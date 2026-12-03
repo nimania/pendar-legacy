@@ -1,5 +1,101 @@
 [
   {
+    "id": "3eeda97eb05cf2",
+    "title": "آنچه داستان را شکل می‌دهد خود موضوع است نه خیال‌پردازی",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/558918/%D8%A2%D9%86%DA%86%D9%87-%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B1%D8%A7-%D8%B4%DA%A9%D9%84-%D9%85%DB%8C-%D8%AF%D9%87%D8%AF-%D8%AE%D9%88%D8%AF-%D9%85%D9%88%D8%B6%D9%88%D8%B9-%D8%A7%D8%B3%D8%AA-%D9%86%D9%87-%D8%AE%DB%8C%D8%A7%D9%84-%D9%BE%D8%B1%D8%AF%D8%A7%D8%B2%DB%8C",
+    "publishedAt": "2026-12-03T07:33:09+00:00",
+    "fetchedAt": "2026-12-03T07:53:21.175375+00:00",
+    "summary": "همدان - کارگردان و نویسنده تئاتر گفت: آنچه داستان را شکل می‌دهد خودِ موضوع است اما به محض ورود به خیال‌پردازی، روش نادرستی را در پیش می‌گیرد، نباید…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "faf08a59fb1609",
+    "title": "ناراستی‌هایِ رفقایِ توده‌ای",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/558926/%D9%86%D8%A7%D8%B1%D8%A7%D8%B3%D8%AA%DB%8C-%D9%87%D8%A7%DB%8C-%D8%B1%D9%81%D9%82%D8%A7%DB%8C-%D8%AA%D9%88%D8%AF%D9%87-%D8%A7%DB%8C",
+    "publishedAt": "2026-12-03T07:16:56+00:00",
+    "fetchedAt": "2026-12-03T07:53:21.175375+00:00",
+    "summary": "محمد صادقی نوشت: روایتِ مهری نوذری، در این مصاحبه‌یِ طولانی و شنیدنی، ما را به اندیشیدن درباره‌یِ زندگیِ او، رنج‌هایِ او، زندگی و رنج‌هایِ سیاوش، و بخشی از…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "71287d266b5994",
+    "title": "سفری از پیرنگ بیرونی تا تحول درونی شخصیت",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/558770/%D8%AF%D8%B1%D9%88%D9%86-%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%D9%81%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%BE%DB%8C%D8%B1%D9%86%DA%AF-%D8%A8%DB%8C%D8%B1%D9%88%D9%86%DB%8C-%D8%AA%D8%A7-%D8%AA%D8%AD%D9%88%D9%84-%D8%AF%D8%B1%D9%88%D9%86%DB%8C-%D8%B4%D8%AE%D8%B5%DB%8C%D8%AA",
+    "publishedAt": "2026-12-03T05:46:04+00:00",
+    "fetchedAt": "2026-12-03T07:53:21.175375+00:00",
+    "summary": "«درون داستان» نوشته دارا مارکس، از کتاب‌های شناخته‌شده در حوزه فیلمنامه‌نویسی، داستان‌پردازی و تحلیل شخصیت است و ایده اصلی آن روایت تغییر درونی شخصیت است.",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "a414cddbecf47e",
+    "title": "شعر خردسال تخصصی بینارشته‌ای و متکی به اجراست",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/558907/%D8%B4%D8%B9%D8%B1-%D8%AE%D8%B1%D8%AF%D8%B3%D8%A7%D9%84-%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C-%D8%A8%DB%8C%D9%86%D8%A7%D8%B1%D8%B4%D8%AA%D9%87-%D8%A7%DB%8C-%D9%88-%D9%85%D8%AA%DA%A9%DB%8C-%D8%A8%D9%87-%D8%A7%D8%AC%D8%B1%D8%A7%D8%B3%D8%AA",
+    "publishedAt": "2026-12-03T05:39:50+00:00",
+    "fetchedAt": "2026-12-03T07:53:21.175375+00:00",
+    "summary": "نخستین جلسه شعر خردسال انجمن نویسندگان کودک و نوجوان دهم آذرماه با مدیریت پیوند فرهادی در محل این انجمن برگزار شد.",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "5afb6ce8903e49",
+    "title": "ستایش آزادی در روزگار فرمان‌برداری",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/556851/%D8%B3%D8%AA%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%DA%AF%D8%A7%D8%B1-%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C",
+    "publishedAt": "2026-12-03T05:30:25+00:00",
+    "fetchedAt": "2026-12-03T07:53:21.175375+00:00",
+    "summary": "بنژامن از آن شخصیت‌هایی است که شیوه زندگی‌شان، خودبه‌خود به نوعی موضع‌گیری اجتماعی تبدیل می‌شود. او به قواعدی که دیگران جدی می‌گیرند، چندان اعتقادی ندارد و حاضر نیست…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "32392258e098ac",
+    "title": "Khatamkari | خاتم کاری",
+    "sourceId": "ihf",
+    "sourceTitle": "بنیاد میراث ایران",
+    "sourceUrl": "https://ihf.org.uk/blog/khatamkari/",
+    "publishedAt": "2026-12-02T17:03:54+00:00",
+    "fetchedAt": "2026-12-03T07:53:21.175375+00:00",
+    "summary": "Khatamkari is a centuries-old Iranian inlay technique that transforms wood and metal into intricate geometric mosaics. Etymologically, the name stems from the Persian khatam (‘inlaying’) and kari (‘craftsmanship’).…",
+    "language": "en",
+    "topicIds": [
+      "heritage",
+      "iran-studies"
+    ],
+    "kind": "article"
+  },
+  {
     "id": "fdfa6ef51c79f9",
     "title": "نه جنگ نه صلح؛ بحران تازه صنعت کاغذ",
     "sourceId": "ibna",
@@ -1176,102 +1272,6 @@
     "publishedAt": "2026-11-24T09:35:02+00:00",
     "fetchedAt": "2026-11-24T10:07:58.902331+00:00",
     "summary": "«نصف جهان» ساخته مرتضی شاملی، پس از سال‌ها بار دیگر در پنجاه‌وهشتمین نشست «شب‌های مستند» موزه سینمای ایران به نمایش درآمد؛ فیلمی با ساختاری تجربی و سرشار از…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "29e873d910717f",
-    "title": "کتابی در بازخوانی اندیشه سیاسی و نظریه حکومت‌داری سعدی",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558499/%DA%A9%D8%AA%D8%A7%D8%A8%DB%8C-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%AE%D9%88%D8%A7%D9%86%DB%8C-%D8%A7%D9%86%D8%AF%DB%8C%D8%B4%D9%87-%D8%B3%DB%8C%D8%A7%D8%B3%DB%8C-%D9%88-%D9%86%D8%B8%D8%B1%DB%8C%D9%87-%D8%AD%DA%A9%D9%88%D9%85%D8%AA-%D8%AF%D8%A7%D8%B1%DB%8C-%D8%B3%D8%B9%D8%AF%DB%8C",
-    "publishedAt": "2026-11-24T09:12:16+00:00",
-    "fetchedAt": "2026-11-24T10:07:58.902331+00:00",
-    "summary": "کتاب «آیین شهریاری در گفتار سیاسی سعدی» اثر پژوهشی مشترکی از سید صادق حقیقت و محمد خورشیدی است که توسط انتشارات کویر به چاپ رسیده است.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "9c895afcf87b5f",
-    "title": "برندگان جایزه بزرگ کتاب آسیا ۲۰۲۶ معرفی شدند",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/557597/%D8%A8%D8%B1%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%AC%D8%A7%DB%8C%D8%B2%D9%87-%D8%A8%D8%B2%D8%B1%DA%AF-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%A2%D8%B3%DB%8C%D8%A7-%DB%B2%DB%B0%DB%B2%DB%B6-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4%D8%AF%D9%86%D8%AF",
-    "publishedAt": "2026-11-23T18:57:13+00:00",
-    "fetchedAt": "2026-11-24T00:06:10.866072+00:00",
-    "summary": "کمیته داوران پنج منطقه شرق آسیا، پس از ارزیابی‌های فشرده میان‌منطقه‌ای، چهار اثر برتر سال ۲۰۲۶ را در دو حوزه تخصصی معرفی کردند. این آثار با عبور از…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "10a3cab0e52e8f",
-    "title": "مدیرعامل خانه کتاب و ادبیات ایران درگذشت رضا امیرخانی را تسلیت گفت",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558515/%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-%D8%AE%D8%A7%D9%86%D9%87-%DA%A9%D8%AA%D8%A7%D8%A8-%D9%88-%D8%A7%D8%AF%D8%A8%DB%8C%D8%A7%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA-%D8%B1%D8%B6%D8%A7-%D8%A7%D9%85%DB%8C%D8%B1%D8%AE%D8%A7%D9%86%DB%8C-%D8%B1%D8%A7-%D8%AA%D8%B3%D9%84%DB%8C%D8%AA",
-    "publishedAt": "2026-11-23T15:09:53+00:00",
-    "fetchedAt": "2026-11-24T00:06:10.866072+00:00",
-    "summary": "ابراهیم حیدری، مدیرعامل خانه کتاب و ادبیات ایران، با صدور پیام درگذشت رضا امیرخانی را تسلیت گفت.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "e2d77e52735369",
-    "title": "آثار رضا امیرخانی در حافظه کتابخانه‌های عمومی ماندگار خواهد ماند",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558513/%D8%A2%D8%AB%D8%A7%D8%B1-%D8%B1%D8%B6%D8%A7-%D8%A7%D9%85%DB%8C%D8%B1%D8%AE%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%81%D8%B8%D9%87-%DA%A9%D8%AA%D8%A7%D8%A8%D8%AE%D8%A7%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D9%85%D8%A7%D9%86%D8%AF",
-    "publishedAt": "2026-11-23T12:56:29+00:00",
-    "fetchedAt": "2026-11-24T00:06:10.866072+00:00",
-    "summary": "دبیرکل نهاد کتابخانه‌های عمومی کشور، با صدور پیام، درگذشت رضا امیرخانی، نویسنده صاحب‌سبک ادبیات داستانی معاصر، را تسلیت گفت و بر جایگاه آثار او در میان علاقه‌مندان به…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "f80efdff491e29",
-    "title": "راه مراقبت از نسخه‌های خطی حصر کردن آن‌ها نیست",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558512/%D8%B1%D8%A7%D9%87-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%AA-%D8%A7%D8%B2-%D9%86%D8%B3%D8%AE%D9%87-%D9%87%D8%A7%DB%8C-%D8%AE%D8%B7%DB%8C-%D8%AD%D8%B5%D8%B1-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A2%D9%86-%D9%87%D8%A7-%D9%86%DB%8C%D8%B3%D8%AA",
-    "publishedAt": "2026-11-23T12:25:44+00:00",
-    "fetchedAt": "2026-11-24T00:06:10.866072+00:00",
-    "summary": "رسول جعفریان، در آیین رونمایی از پایگاه جامع نسخ خطی با هشدار نسبت به آسیب‌پذیری منابع خطی دربرابر حوادث و بحران‌ها، تصریح کرد: گنجینه‌های نسخ خطی صرفاً با…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "c647473f23ccbe",
-    "title": "«دریای شعله‌ور» نقد می‌شود",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558506/%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C-%D8%B4%D8%B9%D9%84%D9%87-%D9%88%D8%B1-%D9%86%D9%82%D8%AF-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-    "publishedAt": "2026-11-23T12:23:07+00:00",
-    "fetchedAt": "2026-11-24T00:06:10.866072+00:00",
-    "summary": "هفتاد و ششمین نشست از سلسله نشست‌های عصر سه‌شنبه‌های بخارا به نقد و بررسی کتاب «دریای شعله‌ور» (مجموعه کامل اشعار اُکتاویو پاز) ترجمه ابوالقاسم اسماعیل‌پور مطلق که از…",
     "language": "fa",
     "topicIds": [
       "literature",
