@@ -1,5 +1,117 @@
 [
   {
+    "id": "0c619624ba0f38",
+    "title": "کتاب جدید میلانی در نگارستان اندیشه",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/558942/%DA%A9%D8%AA%D8%A7%D8%A8-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%85%DB%8C%D9%84%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%86%DA%AF%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D9%86%D8%AF%DB%8C%D8%B4%D9%87",
+    "publishedAt": "2026-12-04T07:52:27+00:00",
+    "fetchedAt": "2026-12-04T08:03:59.420322+00:00",
+    "summary": "روایتِ میلانی در این کتاب از یک مفروضه‌ بنیادین آغاز می‌شود: ایران پس از دهه‌ها انزوا، در حالِ تجربه کردنِ یک «برآمدنِ استراتژیک» است که ریشه‌های آن نه…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "b6c8578cadf892",
+    "title": "پیش از آنکه خبر رسمی شود؛ روایت‌هایی از اضطراب و انتظار",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/557051/%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A2%D9%86%DA%A9%D9%87-%D8%AE%D8%A8%D8%B1-%D8%B1%D8%B3%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%D9%88-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1",
+    "publishedAt": "2026-12-04T06:40:00+00:00",
+    "fetchedAt": "2026-12-04T08:03:59.420322+00:00",
+    "summary": "کتابی که مجموعه‌ای از روایت‌های اهالی قلم از مواجهه با خبر شهادت رهبری را گرد آورده، فقط ثبت لحظه شنیدن یک خبر نیست؛ این روایت‌ها از جامعه‌ای می‌گویند…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "cb6522fdccb995",
+    "title": "رهایی از چنگِ ناخوشی و ملال",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/558940/%D8%B1%D9%87%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%DA%86%D9%86%DA%AF-%D9%86%D8%A7%D8%AE%D9%88%D8%B4%DB%8C-%D9%88-%D9%85%D9%84%D8%A7%D9%84",
+    "publishedAt": "2026-12-04T05:30:00+00:00",
+    "fetchedAt": "2026-12-04T08:03:59.420322+00:00",
+    "summary": "به نظرِ نوح الکریف در کتابِ «زیستن در اکنون» ما گمان می‌کنیم که احساسِ ناراحتی، ناخوشی و خشم، به‌طورِ مستقیم برآمده از شرایطی بد یا نه چندان خوب…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "deea42b5f253ae",
+    "title": "میراثِ مانی",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/558904/%D9%85%DB%8C%D8%B1%D8%A7%D8%AB-%D9%85%D8%A7%D9%86%DB%8C",
+    "publishedAt": "2026-12-04T05:30:00+00:00",
+    "fetchedAt": "2026-12-04T08:03:59.420322+00:00",
+    "summary": "علی نیکویی نوشت: سرگذشت مانویت یادآور حقیقتی مهم در تاریخ‌تمدن است؛ اهمیت و ماندگاری یک اندیشه را نمی‌توان تنها با شمار پیروان، گستره جغرافیایی یا دوام نهادهای دینی…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "6bd9f0d5a0a875",
+    "title": "دو برادر، دو جهان داستانی",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/558486/%D8%AF%D9%88-%D8%A8%D8%B1%D8%A7%D8%AF%D8%B1-%D8%AF%D9%88-%D8%AC%D9%87%D8%A7%D9%86-%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%DB%8C",
+    "publishedAt": "2026-12-04T05:30:00+00:00",
+    "fetchedAt": "2026-12-04T08:03:59.420322+00:00",
+    "summary": "انتشار هم‌زمان دو کتاب «پیپو اسپانو و دو داستان دیگر» از هاینریش مان و «خنوخ و قانون» از توماس مان با ترجمه‌ی محمود حدادی در نشر افق، فرصتی…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "d8cc9efbde67c9",
+    "title": "Golabgiri",
+    "sourceId": "ihf",
+    "sourceTitle": "بنیاد میراث ایران",
+    "sourceUrl": "https://ihf.org.uk/blog/golabgiri/",
+    "publishedAt": "2026-12-03T12:27:45+00:00",
+    "fetchedAt": "2026-12-04T08:03:59.420322+00:00",
+    "summary": "Golabgiri, meaning “making rosewater”, is a 1,000-year-old festival held annually from mid-May to mid-June in Kashan which honours Iran’s national flower: the Damask Rose – known locally as…",
+    "language": "en",
+    "topicIds": [
+      "heritage",
+      "iran-studies"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "ba6bb0a18add05",
+    "title": "Who is Zaal?",
+    "sourceId": "ihf",
+    "sourceTitle": "بنیاد میراث ایران",
+    "sourceUrl": "https://ihf.org.uk/blog/who-is-zaal/",
+    "publishedAt": "2026-12-03T11:20:43+00:00",
+    "fetchedAt": "2026-12-04T08:03:59.420322+00:00",
+    "summary": "Zaal is a legendary Iranian king and one of the greatest warriors in Ferdowsi’s epic poem, the ‘Shahnameh’ (c. 977–1010 AD). Born with a “face like paradise,” yet…",
+    "language": "en",
+    "topicIds": [
+      "heritage",
+      "iran-studies"
+    ],
+    "kind": "article"
+  },
+  {
     "id": "3eeda97eb05cf2",
     "title": "آنچه داستان را شکل می‌دهد خود موضوع است نه خیال‌پردازی",
     "sourceId": "ibna",
@@ -86,7 +198,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/khatamkari/",
     "publishedAt": "2026-12-02T17:03:54+00:00",
-    "fetchedAt": "2026-12-03T07:53:21.175375+00:00",
+    "fetchedAt": "2026-12-04T08:03:59.420322+00:00",
     "summary": "Khatamkari is a centuries-old Iranian inlay technique that transforms wood and metal into intricate geometric mosaics. Etymologically, the name stems from the Persian khatam (‘inlaying’) and kari (‘craftsmanship’).…",
     "language": "en",
     "topicIds": [
@@ -1160,118 +1272,6 @@
     "publishedAt": "2026-11-24T14:14:28+00:00",
     "fetchedAt": "2026-11-24T22:37:40.429460+00:00",
     "summary": "خانواده‌ی رضا امیرخانی زمان برگزاری مراسم تشییع، تدفین و ترحیم این نویسنده را اعلام کردند. مراسم تشییع و تدفین صبح جمعه ۶ آذرماه در بهشت زهرا برگزار می‌شود.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "3a317452ccf58d",
-    "title": "اهمیت شعر نیما در زیبایی‌شناسی است",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558557/%D8%A7%D9%87%D9%85%DB%8C%D8%AA-%D8%B4%D8%B9%D8%B1-%D9%86%DB%8C%D9%85%D8%A7-%D8%AF%D8%B1-%D8%B2%DB%8C%D8%A8%D8%A7%DB%8C%DB%8C-%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%A7%D8%B3%D8%AA",
-    "publishedAt": "2026-11-24T13:03:01+00:00",
-    "fetchedAt": "2026-11-24T22:37:40.429460+00:00",
-    "summary": "مازندران- شاعر و پژوهشگر ادبی، با تاکید بر جایگاه نیما یوشیج در تاریخ فرهنگ و هنر ایران گفت: اهمیت نیما تنها به بنیان‌گذاری شعر نو فارسی محدود نمی‌شود؛…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "ce43b6062d1d65",
-    "title": "خالقِ «جانِستان کابُلستان» دیگر در میان‌مان نیست",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/556476/%D8%AE%D8%A7%D9%84%D9%82-%D8%AC%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%A7%D8%A8%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%DB%8C%DA%AF%D8%B1-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86-%D9%85%D8%A7%D9%86-%D9%86%DB%8C%D8%B3%D8%AA",
-    "publishedAt": "2026-11-24T12:44:16+00:00",
-    "fetchedAt": "2026-11-24T22:37:40.429460+00:00",
-    "summary": "رضا امیرخانی با سفر به افغانستان و انتشار کتاب «جانستان کابلستان» تصویری متفاوت از این سرزمین و مردمانش در ذهن مخاطبان ایرانی ترسیم کرد؛ اثری که به اعتقاد…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "85d10532b2fd92",
-    "title": "پیام سیدمحمد خاتمی برای درگذشت مهدی گلشنی",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558558/%D9%BE%DB%8C%D8%A7%D9%85-%D8%B3%DB%8C%D8%AF%D9%85%D8%AD%D9%85%D8%AF-%D8%AE%D8%A7%D8%AA%D9%85%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA-%D9%85%D9%87%D8%AF%DB%8C-%DA%AF%D9%84%D8%B4%D9%86%DB%8C",
-    "publishedAt": "2026-11-24T12:10:21+00:00",
-    "fetchedAt": "2026-11-24T22:37:40.429460+00:00",
-    "summary": "سیدمحمد خاتمی در پیامی درگذشت دکتر مهدی گلشنی را تسلیت گفت.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "e06821f3a9d51c",
-    "title": "برگزاری آیین رونمایی کتاب «آن روزگاران تهران» در موزه هنرهای معاصر",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558546/%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A2%DB%8C%DB%8C%D9%86-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%A2%D9%86-%D8%B1%D9%88%D8%B2%DA%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D9%85%D9%88%D8%B2%D9%87-%D9%87%D9%86%D8%B1%D9%87%D8%A7%DB%8C",
-    "publishedAt": "2026-11-24T09:43:41+00:00",
-    "fetchedAt": "2026-11-24T10:07:58.902331+00:00",
-    "summary": "آیین رونمایی از کتاب «آن روزگاران تهران» اثر استاد خسرو خورشیدی، هنرمند پیشکسوت تئاتر و سینمای ایران، هم‌زمان با روز ملی طراحی صحنه و زادروز این هنرمند، روز…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "0bff2365840061",
-    "title": "معاون امور اجرایی رئیس‌جمهور دغدغه فعالان چاپ را شنید",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558530/%D9%85%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%85%D9%88%D8%B1-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D8%AF%D8%BA%D8%AF%D8%BA%D9%87-%D9%81%D8%B9%D8%A7%D9%84%D8%A7%D9%86-%DA%86%D8%A7%D9%BE-%D8%B1%D8%A7-%D8%B4%D9%86%DB%8C%D8%AF",
-    "publishedAt": "2026-11-24T09:37:25+00:00",
-    "fetchedAt": "2026-11-24T10:07:58.902331+00:00",
-    "summary": "رئیس اتحادیه صنف چاپخانه‌داران و صحاف تهران، از برگزاری یازدهمین نشست «باهم برای ایران» با حضور معاون امور اجرایی رئیس‌جمهور خبر داد.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "80ef87ad0a4816",
-    "title": "«شاخ بی‌سر» از ۵ آذر در شیراز روی صحنه می‌رود",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558545/%D8%B4%D8%A7%D8%AE-%D8%A8%DB%8C-%D8%B3%D8%B1-%D8%A7%D8%B2-%DB%B5-%D8%A2%D8%B0%D8%B1-%D8%AF%D8%B1-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2-%D8%B1%D9%88%DB%8C-%D8%B5%D8%AD%D9%86%D9%87-%D9%85%DB%8C-%D8%B1%D9%88%D8%AF",
-    "publishedAt": "2026-11-24T09:36:48+00:00",
-    "fetchedAt": "2026-11-24T10:07:58.902331+00:00",
-    "summary": "نمایش «شاخ بی‌سر» به کارگردانی محمد برهمنی از ۵ آذر در سالن بلک‌باکس سی شیراز اجرا می‌شود.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "e9ca7b25ebb258",
-    "title": "«نصف جهان»؛ روایتی رازآلود از روح و حافظه تاریخی ایران",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558543/%D9%86%D8%B5%D9%81-%D8%AC%D9%87%D8%A7%D9%86-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA%DB%8C-%D8%B1%D8%A7%D8%B2%D8%A2%D9%84%D9%88%D8%AF-%D8%A7%D8%B2-%D8%B1%D9%88%D8%AD-%D9%88-%D8%AD%D8%A7%D9%81%D8%B8%D9%87-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
-    "publishedAt": "2026-11-24T09:35:02+00:00",
-    "fetchedAt": "2026-11-24T10:07:58.902331+00:00",
-    "summary": "«نصف جهان» ساخته مرتضی شاملی، پس از سال‌ها بار دیگر در پنجاه‌وهشتمین نشست «شب‌های مستند» موزه سینمای ایران به نمایش درآمد؛ فیلمی با ساختاری تجربی و سرشار از…",
     "language": "fa",
     "topicIds": [
       "literature",
