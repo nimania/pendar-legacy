@@ -1,5 +1,85 @@
 [
   {
+    "id": "5c6a6adb9ff323",
+    "title": "سه پنجره رنگارنگ به دنیای شعر کودک",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/558814/%D8%B3%D9%87-%D9%BE%D9%86%D8%AC%D8%B1%D9%87-%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D9%86%DA%AF-%D8%A8%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%B4%D8%B9%D8%B1-%DA%A9%D9%88%D8%AF%DA%A9",
+    "publishedAt": "2026-12-05T08:01:17+00:00",
+    "fetchedAt": "2026-12-05T08:05:57.255220+00:00",
+    "summary": "یکی از ویژگی‌های قابل‌توجه مجموعه «قند و عسل»، توجه به تفاوت‌های سنی مخاطبان و انتخاب شعرهایی متناسب با گروه‌های مختلف کودکان است. این مجموعه می‌تواند علاوه بر سرگرم…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "46f699e34ac913",
+    "title": "ناشران کودک برای نمایشگاه کتاب آماده می‌شوند",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/558937/%D9%86%D8%A7%D8%B4%D8%B1%D8%A7%D9%86-%DA%A9%D9%88%D8%AF%DA%A9-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
+    "publishedAt": "2026-12-05T07:57:03+00:00",
+    "fetchedAt": "2026-12-05T08:05:57.255220+00:00",
+    "summary": "مدیر کارگروه نمایشگاه کتاب انجمن فرهنگی ناشران کتاب کودک، با اشاره به ثبت‌نام حدود ۱۷۸ ناشر برای حضور در نمایشگاه بین‌المللی کتاب تهران، گفت: با توجه به میزان…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "110c0f590cd7b1",
+    "title": "کتاب «زیر پرچم خدا»؛ روایتی متفاوت از سفر به عتبات عالیات",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/558922/%DA%A9%D8%AA%D8%A7%D8%A8-%D8%B2%DB%8C%D8%B1-%D9%BE%D8%B1%DA%86%D9%85-%D8%AE%D8%AF%D8%A7-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA%DB%8C-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA-%D8%A7%D8%B2-%D8%B3%D9%81%D8%B1-%D8%A8%D9%87-%D8%B9%D8%AA%D8%A8%D8%A7%D8%AA-%D8%B9%D8%A7%D9%84%DB%8C%D8%A7%D8%AA",
+    "publishedAt": "2026-12-05T07:53:47+00:00",
+    "fetchedAt": "2026-12-05T08:05:57.255220+00:00",
+    "summary": "مرکزی ـ کتاب «زیر پرچم خدا» اثر محمد آکریم علمدار، در یکصد و یازدهمین نشست ادبی ـ فرهنگی گردشیاران با عنوان «کتاب نخوان‌ها»، با حضور نویسنده و جمعی…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "52c8fb2620cc18",
+    "title": "نشست نقد و بررسی کتاب «مهندسان انقلابی» برگزار می‌شود",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/558860/%D9%86%D8%B4%D8%B3%D8%AA-%D9%86%D9%82%D8%AF-%D9%88-%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%DA%A9%D8%AA%D8%A7%D8%A8-%D9%85%D9%87%D9%86%D8%AF%D8%B3%D8%A7%D9%86-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+    "publishedAt": "2026-12-05T07:39:21+00:00",
+    "fetchedAt": "2026-12-05T08:05:57.255220+00:00",
+    "summary": "گروه مطالعات فرهنگی مؤسسه مطالعات فرهنگی و اجتماعی، نشست نقد و بررسی کتاب «مهندسان انقلابی؛ یادگیری، سیاست و کنشگری در دانشگاه صنعتی آریامهر (شریف)» را برگزار می‌کند.",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "473fc1b1a4c3a0",
+    "title": "«سلوک صوفیانه»؛ دفتر دوم از مجموعه «رهبانیت متعالی اسلامی»",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/558985/%D8%B3%D9%84%D9%88%DA%A9-%D8%B5%D9%88%D9%81%DB%8C%D8%A7%D9%86%D9%87-%D8%AF%D9%81%D8%AA%D8%B1-%D8%AF%D9%88%D9%85-%D8%A7%D8%B2-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87-%D8%B1%D9%87%D8%A8%D8%A7%D9%86%DB%8C%D8%AA-%D9%85%D8%AA%D8%B9%D8%A7%D9%84%DB%8C-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C",
+    "publishedAt": "2026-12-05T07:38:33+00:00",
+    "fetchedAt": "2026-12-05T08:05:57.255220+00:00",
+    "summary": "این کتاب با بهره‌گیری از آموزه‌های قرآن کریم و روایات اسلامی، می‌کوشد جایگاه سلوک صوفیانه را در منظومه معنوی اسلام تبیین و ارزیابی کند.",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
     "id": "9fc21d83137d8d",
     "title": "«صریح الملک» در اردبیل رونمایی شد",
     "sourceId": "ibna",
@@ -22,7 +102,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/cyrus-the-great-day/",
     "publishedAt": "2026-12-04T14:01:29+00:00",
-    "fetchedAt": "2026-12-04T21:01:27.564439+00:00",
+    "fetchedAt": "2026-12-05T08:05:57.255220+00:00",
     "summary": "he end of October marks a turning point in Iranian history, as we commemorate the day when Kourosh II (559-530 BC) entered and captured Babylon. Dubbed “Cyrus the…",
     "language": "en",
     "topicIds": [
@@ -182,7 +262,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/golabgiri/",
     "publishedAt": "2026-12-03T12:27:45+00:00",
-    "fetchedAt": "2026-12-04T21:01:27.564439+00:00",
+    "fetchedAt": "2026-12-05T08:05:57.255220+00:00",
     "summary": "Golabgiri, meaning “making rosewater”, is a 1,000-year-old festival held annually from mid-May to mid-June in Kashan which honours Iran’s national flower: the Damask Rose – known locally as…",
     "language": "en",
     "topicIds": [
@@ -198,7 +278,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/who-is-zaal/",
     "publishedAt": "2026-12-03T11:20:43+00:00",
-    "fetchedAt": "2026-12-04T21:01:27.564439+00:00",
+    "fetchedAt": "2026-12-05T08:05:57.255220+00:00",
     "summary": "Zaal is a legendary Iranian king and one of the greatest warriors in Ferdowsi’s epic poem, the ‘Shahnameh’ (c. 977–1010 AD). Born with a “face like paradise,” yet…",
     "language": "en",
     "topicIds": [
@@ -1192,86 +1272,6 @@
     "publishedAt": "2026-11-25T15:20:44+00:00",
     "fetchedAt": "2026-11-25T21:51:03.861373+00:00",
     "summary": "چهارمین نشست «فیلم‌پژوهی» با بررسی فیلم «صداها» برگزار شد.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "7ac75b7fef05ad",
-    "title": "ایران با حرکت‌های نوین در زبان‌شناسی همگام است",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558609/%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AD%D8%B1%DA%A9%D8%AA-%D9%87%D8%A7%DB%8C-%D9%86%D9%88%DB%8C%D9%86-%D8%AF%D8%B1-%D8%B2%D8%A8%D8%A7%D9%86-%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D9%87%D9%85%DA%AF%D8%A7%D9%85-%D8%A7%D8%B3%D8%AA",
-    "publishedAt": "2026-11-25T13:12:05+00:00",
-    "fetchedAt": "2026-11-25T21:51:03.861373+00:00",
-    "summary": "ششمین نشست از سلسله‌نشست‌های «هم‌اندیشی کنشگران رایاسپهر فارسی، دربارۀ مسائل زبان فارسی در فضای دیجیتال» ، به معرفی، نقد و رونمایی از کتاب ساخت‌های پیکره‌ای در خط و…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "ac92e4a4f68a2a",
-    "title": "صیانت از کتابخانه‌های قدیمی ضروری است",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558590/%D8%B5%DB%8C%D8%A7%D9%86%D8%AA-%D8%A7%D8%B2-%DA%A9%D8%AA%D8%A7%D8%A8%D8%AE%D8%A7%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%82%D8%AF%DB%8C%D9%85%DB%8C-%D8%B6%D8%B1%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
-    "publishedAt": "2026-11-25T12:20:36+00:00",
-    "fetchedAt": "2026-11-25T21:51:03.861373+00:00",
-    "summary": "آذربایجان‌غربی- مدیرکل کتابخانه‌های عمومی آذربایجان‌غربی با تأکید بر ضرورت صیانت از کتابخانه‌های قدیمی و حفظ هویت تاریخی آن‌ها گفت: تلاش کرده‌ایم کتابخانه‌های باسابقه استان را تا حد امکان…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "7af3c5b277a978",
-    "title": "«خوان یغما» در بازار کتاب",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558605/%D8%AE%D9%88%D8%A7%D9%86-%DB%8C%D8%BA%D9%85%D8%A7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%DA%A9%D8%AA%D8%A7%D8%A8",
-    "publishedAt": "2026-11-25T11:34:32+00:00",
-    "fetchedAt": "2026-11-25T21:51:03.861373+00:00",
-    "summary": "رمان «خوان یغما» در کنار روایت یک عشق، به مفاهیمی، چون آرمان، وفاداری و پیامدهای انتخاب‌های انسان امروز می‌پردازد.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "aba9dc2f7362ce",
-    "title": "برگزاری نمایشگاه گروهی عکس «نظر به اینکه» در شهرکتاب فرشته",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558607/%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%DA%AF%D8%B1%D9%88%D9%87%DB%8C-%D8%B9%DA%A9%D8%B3-%D9%86%D8%B8%D8%B1-%D8%A8%D9%87-%D8%A7%DB%8C%D9%86%DA%A9%D9%87-%D8%AF%D8%B1-%D8%B4%D9%87%D8%B1%DA%A9%D8%AA%D8%A7%D8%A8-%D9%81%D8%B1%D8%B4%D8%AA%D9%87",
-    "publishedAt": "2026-11-25T11:21:05+00:00",
-    "fetchedAt": "2026-11-25T21:51:03.861373+00:00",
-    "summary": "نمایشگاه گروهی عکس «نظر به اینکه» با حضور بیش از ۶۰ هنرمند و با محوریت کتاب، روز جمعه ششم شهریورماه در شهرکتاب فرشته افتتاح خواهد شد.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "e94e5b6e11a46a",
-    "title": "قصه‌های فراموش‌شده مادربزرگ‌ها در کتاب «خاک و خیال» زنده شدند",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/557776/%D9%82%D8%B5%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D8%B1%D8%A7%D9%85%D9%88%D8%B4-%D8%B4%D8%AF%D9%87-%D9%85%D8%A7%D8%AF%D8%B1%D8%A8%D8%B2%D8%B1%DA%AF-%D9%87%D8%A7-%D8%AF%D8%B1-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%AE%D8%A7%DA%A9-%D9%88-%D8%AE%DB%8C%D8%A7%D9%84-%D8%B2%D9%86%D8%AF%D9%87-%D8%B4%D8%AF%D9%86%D8%AF",
-    "publishedAt": "2026-11-25T08:51:45+00:00",
-    "fetchedAt": "2026-11-25T08:53:07.502490+00:00",
-    "summary": "فارس- کتاب «خاک و خیال؛ بازآفرینی قصه‌های گمشده» نوشته عزت‌الله بهمنی، مجموعه‌ای از داستان‌های فولکلوریک ایرانی است که با الهام از روایت‌های شفاهی نسل‌های گذشته، برای مخاطبان کودک…",
     "language": "fa",
     "topicIds": [
       "literature",
