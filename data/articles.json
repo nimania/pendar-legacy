@@ -1,5 +1,85 @@
 [
   {
+    "id": "dae4e7f927c9ad",
+    "title": "پنجمین نمایشگاه تخصصی کتاب فقه و کلام معاصر افتتاح شد",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559054/%D9%BE%D9%86%D8%AC%D9%85%DB%8C%D9%86-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C-%DA%A9%D8%AA%D8%A7%D8%A8-%D9%81%D9%82%D9%87-%D9%88-%DA%A9%D9%84%D8%A7%D9%85-%D9%85%D8%B9%D8%A7%D8%B5%D8%B1-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%B4%D8%AF",
+    "publishedAt": "2026-12-06T16:57:56+00:00",
+    "fetchedAt": "2026-12-06T20:44:35.830545+00:00",
+    "summary": "قم - در آستانه هفته پژوهش و فن‌آوری، پنجمین نمایشگاه تخصصی فقه و کلام معاصر با حضور آیت‌الله محمدجواد فاضل لنکرانی، رئیس مرکز فقهی ائمه اطهار(ع) و حجت‌الاسلام‌…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "30121091a0e290",
+    "title": "کارگروه مشترک وزارت فرهنگ و صمت تشکیل جلسه داد",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559011/%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D9%88%D9%87-%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%D9%88-%D8%B5%D9%85%D8%AA-%D8%AA%D8%B4%DA%A9%DB%8C%D9%84-%D8%AC%D9%84%D8%B3%D9%87-%D8%AF%D8%A7%D8%AF",
+    "publishedAt": "2026-12-06T12:31:52+00:00",
+    "fetchedAt": "2026-12-06T20:44:35.830545+00:00",
+    "summary": "نخستین نشست کارگروه مشترک بررسی مشکلات و چالش‌های واردات و تأمین مواد اولیه صنعت چاپ و بسته‌بندی با حضور مسئولان وزارت فرهنگ و ارشاد اسلامی، وزارت صنعت، معدن…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "64af69e4e153ff",
+    "title": "من از آینده می‌آیم",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559049/%D9%85%D9%86-%D8%A7%D8%B2-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D9%85%DB%8C-%D8%A2%DB%8C%D9%85",
+    "publishedAt": "2026-12-06T11:02:46+00:00",
+    "fetchedAt": "2026-12-06T20:44:35.830545+00:00",
+    "summary": "جلسه شعر ادبیات هفت با حضور حافظ موسوی در کافه کتاب فراموشی برگزار شد.",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "fe924106f299db",
+    "title": "آیین امین کتاب",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/photo/559048/%D8%A2%DB%8C%DB%8C%D9%86-%D8%A7%D9%85%DB%8C%D9%86-%DA%A9%D8%AA%D8%A7%D8%A8",
+    "publishedAt": "2026-12-06T10:21:28+00:00",
+    "fetchedAt": "2026-12-06T20:44:35.830545+00:00",
+    "summary": "آیین امین کتاب با حضور غلامعلی حداد عادل رئیس فرهنگستان زبان و ادب فارسی، احمدمسجدجامعی قائم مقام بنیاد دایره‌المعارف بزرگ اسلامی، غلامرضا امیرخانی رئیس سازمان اسناد و کتابخانه…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "c2b13c7536f167",
+    "title": "همدردی با زنان",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/558881/%D9%87%D9%85%D8%AF%D8%B1%D8%AF%DB%8C-%D8%A8%D8%A7-%D8%B2%D9%86%D8%A7%D9%86",
+    "publishedAt": "2026-12-06T10:10:17+00:00",
+    "fetchedAt": "2026-12-06T20:44:35.830545+00:00",
+    "summary": "کتاب «نقشه راه سلامت زن» نوشته شارون مالون، جدیدترین اثر نشر مهکامه، تلاشی برای شکستن سکوت در مورد سلامت زنان است؛ کتابی که به سلامت زنان می‌پردازد و…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
     "id": "0a34582ca2085a",
     "title": "ایجاد شهر شاهنامه و احداث یادمان خواجوی کرمانی در دستور کار کرمان",
     "sourceId": "ibna",
@@ -262,7 +342,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/cyrus-the-great-day/",
     "publishedAt": "2026-12-04T14:01:29+00:00",
-    "fetchedAt": "2026-12-06T07:51:51.463233+00:00",
+    "fetchedAt": "2026-12-06T20:44:35.830545+00:00",
     "summary": "he end of October marks a turning point in Iranian history, as we commemorate the day when Kourosh II (559-530 BC) entered and captured Babylon. Dubbed “Cyrus the…",
     "language": "en",
     "topicIds": [
@@ -422,7 +502,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/golabgiri/",
     "publishedAt": "2026-12-03T12:27:45+00:00",
-    "fetchedAt": "2026-12-06T07:51:51.463233+00:00",
+    "fetchedAt": "2026-12-06T20:44:35.830545+00:00",
     "summary": "Golabgiri, meaning “making rosewater”, is a 1,000-year-old festival held annually from mid-May to mid-June in Kashan which honours Iran’s national flower: the Damask Rose – known locally as…",
     "language": "en",
     "topicIds": [
@@ -438,7 +518,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/who-is-zaal/",
     "publishedAt": "2026-12-03T11:20:43+00:00",
-    "fetchedAt": "2026-12-06T07:51:51.463233+00:00",
+    "fetchedAt": "2026-12-06T20:44:35.830545+00:00",
     "summary": "Zaal is a legendary Iranian king and one of the greatest warriors in Ferdowsi’s epic poem, the ‘Shahnameh’ (c. 977–1010 AD). Born with a “face like paradise,” yet…",
     "language": "en",
     "topicIds": [
@@ -1192,86 +1272,6 @@
     "publishedAt": "2026-11-27T07:46:00+00:00",
     "fetchedAt": "2026-11-27T08:50:09.808893+00:00",
     "summary": "مرحوم سیدعبدالغفار طهوری، سال ۱۳۳۲ «کتابخانه طهوری» را در خیابان شاه‌آباد سابق جمهوری فعلی تاسیس و سال ۱۳۴۳ به خیابان شاه‌رضای سابق انقلاب اسلامی فعلی روبه‌روی دانشگاه تهران،…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "533a3065387723",
-    "title": "«آوازه‌خوان‌های پل خواجو»؛ صدای متکثر داستان‌نویسان اصفهان",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558636/%D8%A2%D9%88%D8%A7%D8%B2%D9%87-%D8%AE%D9%88%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D9%BE%D9%84-%D8%AE%D9%88%D8%A7%D8%AC%D9%88-%D8%B5%D8%AF%D8%A7%DB%8C-%D9%85%D8%AA%DA%A9%D8%AB%D8%B1-%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%86%D9%88%DB%8C%D8%B3%D8%A7%D9%86-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86",
-    "publishedAt": "2026-11-27T07:20:00+00:00",
-    "fetchedAt": "2026-11-27T08:50:09.808893+00:00",
-    "summary": "کتاب «آوازه‌خوان‌های پل خواجو» مجموعه‌ای برای بازتاب صدای داستان‌نویسان معاصر اصفهان است.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "101ffc3545c855",
-    "title": "بازخوانی حافظه ادبی قره‌داغ در «جُنگ ادبی رواسجان»",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558632/%D8%A8%D8%A7%D8%B2%D8%AE%D9%88%D8%A7%D9%86%DB%8C-%D8%AD%D8%A7%D9%81%D8%B8%D9%87-%D8%A7%D8%AF%D8%A8%DB%8C-%D9%82%D8%B1%D9%87-%D8%AF%D8%A7%D8%BA-%D8%AF%D8%B1-%D8%AC%D9%86%DA%AF-%D8%A7%D8%AF%D8%A8%DB%8C-%D8%B1%D9%88%D8%A7%D8%B3%D8%AC%D8%A7%D9%86",
-    "publishedAt": "2026-11-27T07:06:19+00:00",
-    "fetchedAt": "2026-11-27T08:50:09.808893+00:00",
-    "summary": "آذربایجان شرقی- نسخه تصحیح‌شده یک دست‌نوشته ادبی از دوران قاجار، با گردآوری اشعار و آثار ۵۴ شاعر فارسی‌زبان، ترک‌زبان و ترک جغتایی، به همت حسین دوستی و توسط…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "9d7032487afa0d",
-    "title": "اختصاص کاغذ به ناشران سرعت می‌گیرد",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558638/%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5-%DA%A9%D8%A7%D8%BA%D8%B0-%D8%A8%D9%87-%D9%86%D8%A7%D8%B4%D8%B1%D8%A7%D9%86-%D8%B3%D8%B1%D8%B9%D8%AA-%D9%85%DB%8C-%DA%AF%DB%8C%D8%B1%D8%AF",
-    "publishedAt": "2026-11-27T06:55:13+00:00",
-    "fetchedAt": "2026-11-27T08:50:09.808893+00:00",
-    "summary": "قم - مدیرکل دفتر توسعه کتاب و کتابخوانی وزارت فرهنگ و ارشاد اسلامی گفت: در روزهای آتی با ورود کاغذ، توزیع کاغذ یارانه‌ای بین ناشران سرعت می‌گیرد.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "0509155b09f46e",
-    "title": "فیزیک‌دان طراز نخستین",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558645/%D9%81%DB%8C%D8%B2%DB%8C%DA%A9-%D8%AF%D8%A7%D9%86-%D8%B7%D8%B1%D8%A7%D8%B2-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86",
-    "publishedAt": "2026-11-27T06:47:37+00:00",
-    "fetchedAt": "2026-11-27T08:50:09.808893+00:00",
-    "summary": "ارتحال اندوه‌بار مرحوم مبرور دکتر مهدی گلشنی فیزیک‌دان طراز نخستین معاصر ایرانِ مینوی‌نشان، موجب کمال تأسف است.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "a7b2d9f033fd68",
-    "title": "کتابخانه قدیمی آرندان به چرخه خدمت بازگشت",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558629/%DA%A9%D8%AA%D8%A7%D8%A8%D8%AE%D8%A7%D9%86%D9%87-%D9%82%D8%AF%DB%8C%D9%85%DB%8C-%D8%A2%D8%B1%D9%86%D8%AF%D8%A7%D9%86-%D8%A8%D8%A7-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1-%DB%B2-%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%A8%D9%87-%DA%86%D8%B1%D8%AE%D9%87-%D8%AE%D8%AF%D9%85%D8%AA",
-    "publishedAt": "2026-11-26T10:49:04+00:00",
-    "fetchedAt": "2026-11-26T21:44:39.591533+00:00",
-    "summary": "کردستان - کتابخانه عمومی آیت‌الله مردوخ روستای آرندان شهرستان سنندج پس از اجرای عملیات بازسازی و بهسازی ساختمان و نوسازی تجهیزات، با حضور جمعی از مسئولان استانی و…",
     "language": "fa",
     "topicIds": [
       "literature",
