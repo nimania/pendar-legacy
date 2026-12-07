@@ -1,5 +1,85 @@
 [
   {
+    "id": "01b847da878e28",
+    "title": "سهند خیرآبادی «اپرای سه پولی» را به صحنه می‌آورد",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559079/%D8%B3%D9%87%D9%86%D8%AF-%D8%AE%DB%8C%D8%B1%D8%A2%D8%A8%D8%A7%D8%AF%DB%8C-%D8%A7%D9%BE%D8%B1%D8%A7%DB%8C-%D8%B3%D9%87-%D9%BE%D9%88%D9%84%DB%8C-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%B5%D8%AD%D9%86%D9%87-%D9%85%DB%8C-%D8%A2%D9%88%D8%B1%D8%AF",
+    "publishedAt": "2026-12-07T08:04:29+00:00",
+    "fetchedAt": "2026-12-07T08:38:18.777421+00:00",
+    "summary": "نمایش «اپرای سه پولی» به کارگردانی سهند خیرآبادی و تهیه‌کنندگی سعید کریمیان، از اواخر آذرماه در تماشاخانه ایرانشهر اجرا می‌شود.",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "6805201b01cbd8",
+    "title": "در حسرت کتاب تاریخ شفاهی زن سیاسمتداری که منتشر نشد",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559072/%DA%A9%D8%AA%D8%A7%D8%A8-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D8%B4%D9%81%D8%A7%D9%87%DB%8C-%D8%B2%D9%86-%D8%B3%DB%8C%D8%A7%D8%B3%D9%85%D8%AA%D8%AF%D8%A7%D8%B1%DB%8C-%DA%A9%D9%87-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D9%86%D8%B4%D8%AF",
+    "publishedAt": "2026-12-07T07:55:46+00:00",
+    "fetchedAt": "2026-12-07T08:38:18.777421+00:00",
+    "summary": "اهمیت ثبت این روایت‌ها در آن است که اسناد رسمی مجلس معمولاً مصوبات، مذاکرات و مواضع اعلام‌شده نمایندگان را ثبت می‌کنند، اما درباره تجربه‌های فردی، چالش‌های فعالیت سیاسی،…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "9468fdd790a859",
+    "title": "دانشجو؛ ابژه نیست، سوژه است",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559075/%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88-%D8%A7%D8%A8%DA%98%D9%87-%D9%86%DB%8C%D8%B3%D8%AA-%D8%B3%D9%88%DA%98%D9%87-%D8%A7%D8%B3%D8%AA",
+    "publishedAt": "2026-12-07T07:45:12+00:00",
+    "fetchedAt": "2026-12-07T08:38:18.777421+00:00",
+    "summary": "استاد دانشگاه شاهد نوشت:‌ باید به زبان دانشجو سخن گفت؛ نه به معنای گفتن آنچه او دوست دارد بشنود، بلکه به معنای شناخت جهان ذهنی و دغدغه‌هایش از…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "80a95438079847",
+    "title": "«شبیخون به پاسارگاد» در شیراز منتشر شد",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/558606/%D8%B4%D8%A8%DB%8C%D8%AE%D9%88%D9%86-%D8%A8%D9%87-%D9%BE%D8%A7%D8%B3%D8%A7%D8%B1%DA%AF%D8%A7%D8%AF-%D8%AF%D8%B1-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D8%B4%D8%AF",
+    "publishedAt": "2026-12-07T07:39:46+00:00",
+    "fetchedAt": "2026-12-07T08:38:18.777421+00:00",
+    "summary": "فارس- کتاب «شبیخون به پاسارگاد»، نوشته مهدی فتحی، پژوهشگر پاسارگادی، با ویراستاری کرامت یزدانی (اشک) در آذر ۱۴۰۵ از سوی انتشارات نویسندگان پارس در شیراز منتشر شد.",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "af50c4e68e780d",
+    "title": "فشار هزینه خرید کتاب را برای دانشجو کم کنیم",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/558990/%D9%81%D8%B4%D8%A7%D8%B1-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D8%AE%D8%B1%DB%8C%D8%AF-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88-%DA%A9%D9%85-%DA%A9%D9%86%DB%8C%D9%85",
+    "publishedAt": "2026-12-07T07:38:52+00:00",
+    "fetchedAt": "2026-12-07T08:38:18.777421+00:00",
+    "summary": "مدیرمسئول انجمن فرهنگی ناشران کتاب دانشگاهی، با اعلام آمار ثبت‌نام ناشران دانشگاهی در نمایشگاه کتاب تهران، برضرورت تسریع توزیع کاغذ، پرداخت تسهیلات به ناشران، اختصاص یارانه ویژه خرید…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
     "id": "dae4e7f927c9ad",
     "title": "پنجمین نمایشگاه تخصصی کتاب فقه و کلام معاصر افتتاح شد",
     "sourceId": "ibna",
@@ -342,7 +422,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/cyrus-the-great-day/",
     "publishedAt": "2026-12-04T14:01:29+00:00",
-    "fetchedAt": "2026-12-06T20:44:35.830545+00:00",
+    "fetchedAt": "2026-12-07T08:38:18.777421+00:00",
     "summary": "he end of October marks a turning point in Iranian history, as we commemorate the day when Kourosh II (559-530 BC) entered and captured Babylon. Dubbed “Cyrus the…",
     "language": "en",
     "topicIds": [
@@ -502,7 +582,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/golabgiri/",
     "publishedAt": "2026-12-03T12:27:45+00:00",
-    "fetchedAt": "2026-12-06T20:44:35.830545+00:00",
+    "fetchedAt": "2026-12-07T08:38:18.777421+00:00",
     "summary": "Golabgiri, meaning “making rosewater”, is a 1,000-year-old festival held annually from mid-May to mid-June in Kashan which honours Iran’s national flower: the Damask Rose – known locally as…",
     "language": "en",
     "topicIds": [
@@ -518,7 +598,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/who-is-zaal/",
     "publishedAt": "2026-12-03T11:20:43+00:00",
-    "fetchedAt": "2026-12-06T20:44:35.830545+00:00",
+    "fetchedAt": "2026-12-07T08:38:18.777421+00:00",
     "summary": "Zaal is a legendary Iranian king and one of the greatest warriors in Ferdowsi’s epic poem, the ‘Shahnameh’ (c. 977–1010 AD). Born with a “face like paradise,” yet…",
     "language": "en",
     "topicIds": [
@@ -1192,86 +1272,6 @@
     "publishedAt": "2026-11-27T12:11:26+00:00",
     "fetchedAt": "2026-11-27T21:28:52.406016+00:00",
     "summary": "ارکستر موسیقی ملی ایران به رهبری همایون رحیمیان و خوانندگی امیر رفعتی جمعه ۱۳ آذرماه ۱۴۰۵ با اجرای برنامه‌ای با عنوان \"با ما و پنهان...\" در تالار وحدت…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "9a7425b05ce18a",
-    "title": "بازگشت نویسنده «منِ او» به او",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/photo/558653/%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D9%86%D9%88%DB%8C%D8%B3%D9%86%D8%AF%D9%87-%D9%85%D9%86-%D8%A7%D9%88-%D8%A8%D9%87-%D8%A7%D9%88",
-    "publishedAt": "2026-11-27T11:18:49+00:00",
-    "fetchedAt": "2026-11-27T21:28:52.406016+00:00",
-    "summary": "آیین تشییع و خاکسپاری پیکر زنده‌یاد رضا امیرخانی جمعه (۶ آذر ۱۴۰۵) با حضور جمعی از نویسندگان، شاعران، مترجمان، ناشران، مدیران فرهنگی، چهره‌های ادبی و هنری، خانواده آن…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "72b781ab41277e",
-    "title": "دانشنامه اصفهان در انتخاب سرآمدان اصفهان به‌عنوان نهاد پژوهشی و فرهنگی برتر معرفی شد",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558650/%D8%AF%D8%A7%D9%86%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%D8%B3%D8%B1%D8%A2%D9%85%D8%AF%D8%A7%D9%86-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%A8%D9%87-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D9%86%D9%87%D8%A7%D8%AF-%D9%BE%DA%98%D9%88%D9%87%D8%B4%DB%8C",
-    "publishedAt": "2026-11-27T10:41:08+00:00",
-    "fetchedAt": "2026-11-27T21:28:52.406016+00:00",
-    "summary": "اصفهان- دانشنامه اصفهان اصفهانیکا به‌عنوان نهاد پژوهشی و فرهنگی برتر در انتخاب سرآمدان اصفهان ۱۴۰۵ معرفی و تجلیل شد؛ جایزه‌ای که در شانزدهمین همایش نکوداشت روز اصفهان، به…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "3bd18ef0d7ecf3",
-    "title": "هزار عنوان از میراث ناملموس اصفهان در یک کتاب ثبت شد",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558649/%D9%87%D8%B2%D8%A7%D8%B1-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D8%B2-%D9%85%DB%8C%D8%B1%D8%A7%D8%AB-%D9%86%D8%A7%D9%85%D9%84%D9%85%D9%88%D8%B3-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%DB%8C%DA%A9-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%AB%D8%A8%D8%AA-%D8%B4%D8%AF",
-    "publishedAt": "2026-11-27T10:38:39+00:00",
-    "fetchedAt": "2026-11-27T21:28:52.406016+00:00",
-    "summary": "اصفهان- کتاب «سیاهه‌برداری از میراث ناملموس معرف (نمایانگر) در استان اصفهان»، با ثبت و معرفی هزار عنوان از داشته‌های فرهنگی این استان، در شانزدهمین همایش نکوداشت روز اصفهان…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "9cdeec85bb247d",
-    "title": "رضا امیرخانی در جوار پدرش آرام گرفت؛ بدرقه نویسنده‌ای که با قلمش جادوگری می‌کرد",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558652/%D8%B1%D8%B6%D8%A7-%D8%A7%D9%85%DB%8C%D8%B1%D8%AE%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%AC%D9%88%D8%A7%D8%B1-%D9%BE%D8%AF%D8%B1%D8%B4-%D8%A2%D8%B1%D8%A7%D9%85-%DA%AF%D8%B1%D9%81%D8%AA",
-    "publishedAt": "2026-11-27T09:55:18+00:00",
-    "fetchedAt": "2026-11-27T21:28:52.406016+00:00",
-    "summary": "پیکر رضا امیرخانی، نویسنده و منتقد ادبی، امروز جمعه ششم آذرماه در قطعه ۵۱ بهشت زهرا(س)، در جوار پدرش به خاک سپرده شد. این مراسم با حضور جمع…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "ea92f1d2d48d3b",
-    "title": "کتابخانه طهوری",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558610/%DA%A9%D8%AA%D8%A7%D8%A8%D8%AE%D8%A7%D9%86%D9%87-%D8%B7%D9%87%D9%88%D8%B1%DB%8C",
-    "publishedAt": "2026-11-27T07:46:00+00:00",
-    "fetchedAt": "2026-11-27T08:50:09.808893+00:00",
-    "summary": "مرحوم سیدعبدالغفار طهوری، سال ۱۳۳۲ «کتابخانه طهوری» را در خیابان شاه‌آباد سابق جمهوری فعلی تاسیس و سال ۱۳۴۳ به خیابان شاه‌رضای سابق انقلاب اسلامی فعلی روبه‌روی دانشگاه تهران،…",
     "language": "fa",
     "topicIds": [
       "literature",
