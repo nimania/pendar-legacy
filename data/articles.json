@@ -1,5 +1,85 @@
 [
   {
+    "id": "2f72ea97772528",
+    "title": "اختتامیه نخستین رویداد بین‌المللی کتاب سال اکو",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/photo/559103/%D8%A7%D8%AE%D8%AA%D8%AA%D8%A7%D9%85%DB%8C%D9%87-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D8%B1%D9%88%DB%8C%D8%AF%D8%A7%D8%AF-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%B3%D8%A7%D9%84-%D8%A7%DA%A9%D9%88",
+    "publishedAt": "2026-12-07T17:09:17+00:00",
+    "fetchedAt": "2026-12-08T02:21:15.597371+00:00",
+    "summary": "آیین پایانی و تجلیل از آثار نخستین دوره رویداد بین‌المللی «کتاب سال اکو ۲۰۲۶» (ECO Book of the Year ۲۰۲۶)، دوشنبه (۱۶ آذرماه۱۴۰۵) با حضور محسن جوادی معاون…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "7d459b36dd1d8a",
+    "title": "آغاز ثبت‌نام خبرنگاران و فعالان رسانه‌ای در نمایشگاه بین‌المللی کتاب تهران",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559101/%D8%A2%D8%BA%D8%A7%D8%B2-%D8%AB%D8%A8%D8%AA-%D9%86%D8%A7%D9%85-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%88-%D9%81%D8%B9%D8%A7%D9%84%D8%A7%D9%86-%D8%B1%D8%B3%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D8%AF%D8%B1-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C",
+    "publishedAt": "2026-12-07T15:05:38+00:00",
+    "fetchedAt": "2026-12-08T02:21:15.597371+00:00",
+    "summary": "تاریخ شروع ثبت‌نام اصحاب رسانه برای حضور و پوشش خبری سی‌وهفتمین نمایشگاه بین‌المللی کتاب تهران اعلام شد.",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "5c0f94241bd435",
+    "title": "۵ پیشنهاد ایران برای اتحاد فرهنگی در اکو",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559100/%DB%B5-%D9%BE%DB%8C%D8%B4%D9%86%D9%87%D8%A7%D8%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C-%D8%AF%D8%B1-%D8%A7%DA%A9%D9%88",
+    "publishedAt": "2026-12-07T14:15:48+00:00",
+    "fetchedAt": "2026-12-08T02:21:15.597371+00:00",
+    "summary": "معاون امور فرهنگی وزیر فرهنگ و ارشاد اسلامی، با ارائه پنج طرح عملیاتی شامل تأسیس صندوق ترجمه و سامانه کپی‌رایت، از تلاش ایران برای تقویت صنعت نشر و…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "29c2f2c6b78f41",
+    "title": "صدِ منهای یک",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559099/%D8%B5%D8%AF-%D9%85%D9%86%D9%87%D8%A7%DB%8C-%DB%8C%DA%A9",
+    "publishedAt": "2026-12-07T13:12:48+00:00",
+    "fetchedAt": "2026-12-08T02:21:15.597371+00:00",
+    "summary": "فتح‌الله مجتبائی پس از آن‌که شمع ٩٩ سالگی خود را خاموش کرد، گفت: هرگاه به مرکز دائرةالمعارف بزرگ اسلامی و می‌آیم و در جمع شما دوستان حاضر می‌شوم،…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "06090d8939f93f",
+    "title": "بیش از هزار اثر در پویش ملی «تسبیح و ضریح» خلق شد",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559093/%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%D9%87%D8%B2%D8%A7%D8%B1-%D8%A7%D8%AB%D8%B1-%D8%AF%D8%B1-%D9%BE%D9%88%DB%8C%D8%B4-%D9%85%D9%84%DB%8C-%D8%AA%D8%B3%D8%A8%DB%8C%D8%AD-%D9%88-%D8%B6%D8%B1%DB%8C%D8%AD-%D8%AE%D9%84%D9%82-%D8%B4%D8%AF",
+    "publishedAt": "2026-12-07T11:26:32+00:00",
+    "fetchedAt": "2026-12-08T02:21:15.597371+00:00",
+    "summary": "بیش از یک‌هزار تسبیح و ضریح دست‌ساخته اعضای مراکز فرهنگی‌هنری کانون پرورش فکری کودکان و نوجوانان سراسر کشور در پویش ملی «تسبیح و ضریح» به استان هرمزگان ارسال…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
     "id": "01b847da878e28",
     "title": "سهند خیرآبادی «اپرای سه پولی» را به صحنه می‌آورد",
     "sourceId": "ibna",
@@ -422,7 +502,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/cyrus-the-great-day/",
     "publishedAt": "2026-12-04T14:01:29+00:00",
-    "fetchedAt": "2026-12-07T08:38:18.777421+00:00",
+    "fetchedAt": "2026-12-08T02:21:15.597371+00:00",
     "summary": "he end of October marks a turning point in Iranian history, as we commemorate the day when Kourosh II (559-530 BC) entered and captured Babylon. Dubbed “Cyrus the…",
     "language": "en",
     "topicIds": [
@@ -582,7 +662,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/golabgiri/",
     "publishedAt": "2026-12-03T12:27:45+00:00",
-    "fetchedAt": "2026-12-07T08:38:18.777421+00:00",
+    "fetchedAt": "2026-12-08T02:21:15.597371+00:00",
     "summary": "Golabgiri, meaning “making rosewater”, is a 1,000-year-old festival held annually from mid-May to mid-June in Kashan which honours Iran’s national flower: the Damask Rose – known locally as…",
     "language": "en",
     "topicIds": [
@@ -598,7 +678,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/who-is-zaal/",
     "publishedAt": "2026-12-03T11:20:43+00:00",
-    "fetchedAt": "2026-12-07T08:38:18.777421+00:00",
+    "fetchedAt": "2026-12-08T02:21:15.597371+00:00",
     "summary": "Zaal is a legendary Iranian king and one of the greatest warriors in Ferdowsi’s epic poem, the ‘Shahnameh’ (c. 977–1010 AD). Born with a “face like paradise,” yet…",
     "language": "en",
     "topicIds": [
@@ -1192,86 +1272,6 @@
     "publishedAt": "2026-11-28T08:04:07+00:00",
     "fetchedAt": "2026-11-28T08:07:50.100342+00:00",
     "summary": "آذربایجان شرقی - یکصد و هفتادمین نشست نقد کتاب مؤسسه مردم‌نهاد وادی حیات به نقد و بررسی رمان «جاده» اثر کورمک مک‌کارتی اختصاص یافت؛ در این نشست، سجاد…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "8942275cb04182",
-    "title": "کتابدار آموزشگاهی؛ راهنمای نسل جدید در مسیر سواد اطلاعاتی",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558466/%DA%A9%D8%AA%D8%A7%D8%A8%D8%AF%D8%A7%D8%B1-%D8%A2%D9%85%D9%88%D8%B2%D8%B4%DA%AF%D8%A7%D9%87%DB%8C-%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C-%D9%86%D8%B3%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%D8%B3%D9%88%D8%A7%D8%AF-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA%DB%8C",
-    "publishedAt": "2026-11-28T07:58:00+00:00",
-    "fetchedAt": "2026-11-28T08:07:50.100342+00:00",
-    "summary": "خوزستان- در روزگاری که دسترسی به اطلاعات آسان‌ شده، تشخیص اطلاعات معتبر از نادرست و تبدیل داده‌های پراکنده به شناخت و آگاهی، یکی از مهم‌ترین چالش‌های نسل جدید…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "b8a6b829dee49e",
-    "title": "«نگارستان ملت: تاریخ شفاهی حسن طاهردل» منتشر شد",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558683/%D9%86%DA%AF%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D9%84%D8%AA-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D8%B4%D9%81%D8%A7%D9%87%DB%8C-%D8%AD%D8%B3%D9%86-%D8%B7%D8%A7%D9%87%D8%B1%D8%AF%D9%84-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D8%B4%D8%AF",
-    "publishedAt": "2026-11-28T07:56:42+00:00",
-    "fetchedAt": "2026-11-28T08:07:50.100342+00:00",
-    "summary": "کتاب «نگارستان ملت: تاریخ شفاهی حسن طاهردل» با مصاحبه و تدوین شفیقه‌سادات نیک‌نفس، روایتی از زندگی، فعالیت‌های اجتماعی و تجربه‌های مدیریتی راوی در نظام بانکی و دستگاه اقتصادی…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "5a1f23a4ddc5b1",
-    "title": "گروه کارگردانی «خشم و هیاهو» معرفی شدند",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558688/%DA%AF%D8%B1%D9%88%D9%87-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%AF%D8%A7%D9%86%DB%8C-%D8%AE%D8%B4%D9%85-%D9%88-%D9%87%DB%8C%D8%A7%D9%87%D9%88-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4%D8%AF%D9%86%D8%AF",
-    "publishedAt": "2026-11-28T07:41:47+00:00",
-    "fetchedAt": "2026-11-28T08:07:50.100342+00:00",
-    "summary": "هشت هنرمند شناخته شده و جوان تئاتر در کنار مریم کاظمی قرار گرفته اند تا یکی از پیچیده ترین آثار نمایشی قرن نوزده میلادی برای اجرای صحنه ای…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "fa028a5bfa79d0",
-    "title": "سریال جدید نتفلیکس یک کلاسیک مدرن است",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558659/%D8%B3%D8%B1%DB%8C%D8%A7%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%86%D8%AA%D9%81%D9%84%DB%8C%DA%A9%D8%B3-%DB%8C%DA%A9-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-%D9%85%D8%AF%D8%B1%D9%86-%D8%A7%D8%B3%D8%AA",
-    "publishedAt": "2026-11-28T07:41:04+00:00",
-    "fetchedAt": "2026-11-28T08:07:50.100342+00:00",
-    "summary": "سریال جنایی ۹ قسمتی نتفلیکس که بر اساس مجموعه‌کتابی پرفروش ساخته شده، اکنون به یک «کلاسیک مدرن» تبدیل شده است. «کارآگاه هوله» با اقتباس از پنجمین رمان مجموعه…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "2d3ed0a212192c",
-    "title": "ارکستر موسیقی ملی ایران با \"با ما و پنهان...\" به تالار وحدت می‌آید",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558654/%D8%A7%D8%B1%DA%A9%D8%B3%D8%AA%D8%B1-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D9%85%D9%84%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%D8%A8%D8%A7-%D9%85%D8%A7-%D9%88-%D9%BE%D9%86%D9%87%D8%A7%D9%86-%D8%A8%D9%87-%D8%AA%D8%A7%D9%84%D8%A7%D8%B1-%D9%88%D8%AD%D8%AF%D8%AA-%D9%85%DB%8C-%D8%A2%DB%8C%D8%AF",
-    "publishedAt": "2026-11-27T12:11:26+00:00",
-    "fetchedAt": "2026-11-27T21:28:52.406016+00:00",
-    "summary": "ارکستر موسیقی ملی ایران به رهبری همایون رحیمیان و خوانندگی امیر رفعتی جمعه ۱۳ آذرماه ۱۴۰۵ با اجرای برنامه‌ای با عنوان \"با ما و پنهان...\" در تالار وحدت…",
     "language": "fa",
     "topicIds": [
       "literature",
