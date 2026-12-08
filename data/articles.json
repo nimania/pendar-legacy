@@ -1,5 +1,85 @@
 [
   {
+    "id": "62058829820127",
+    "title": "در ستایش صلح",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/photo/559160/%D8%AF%D8%B1-%D8%B3%D8%AA%D8%A7%DB%8C%D8%B4-%D8%B5%D9%84%D8%AD",
+    "publishedAt": "2026-12-08T15:47:36+00:00",
+    "fetchedAt": "2026-12-08T18:50:51.517653+00:00",
+    "summary": "مجله سیاست‌نامه با همکاری مرکز پژوهش‌های خاورمیانه، انجمن مطالعات صلح، خانه اندیشمندان علوم انسانی و نشر همرخ، سومین نشست از مجموعه برنامه‌های نقد و بررسی کتاب را با…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "3454b9ecad193e",
+    "title": "خودکار شیفر؛ شناخت برند شیفر و راهنمای انتخاب قلم شیفر اصل",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559159/%D8%AE%D9%88%D8%AF%DA%A9%D8%A7%D8%B1-%D8%B4%DB%8C%D9%81%D8%B1-%D8%B4%D9%86%D8%A7%D8%AE%D8%AA-%D8%A8%D8%B1%D9%86%D8%AF-%D8%B4%DB%8C%D9%81%D8%B1-%D9%88-%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%D9%82%D9%84%D9%85-%D8%B4%DB%8C%D9%81%D8%B1-%D8%A7%D8%B5%D9%84",
+    "publishedAt": "2026-12-08T14:32:35+00:00",
+    "fetchedAt": "2026-12-08T18:50:51.517653+00:00",
+    "summary": "شیفر (Sheaffer) یکی از نام‌های کلاسیک صنعت قلم است؛ این مطلب به معرفی برند، تفاوت مدل‌های خودکار، روان‌نویس و خودنویس شیفر، نکات تشخیص قلم شیفر اصل، ملاک‌های انتخاب…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "b8bf401dc3a92d",
+    "title": "چگونه ادمین های اینستاگرام را حذف کنیم؟",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559158/%DA%86%DA%AF%D9%88%D9%86%D9%87-%D8%A7%D8%AF%D9%85%DB%8C%D9%86-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D9%86%D8%B3%D8%AA%D8%A7%DA%AF%D8%B1%D8%A7%D9%85-%D8%B1%D8%A7-%D8%AD%D8%B0%D9%81-%DA%A9%D9%86%DB%8C%D9%85",
+    "publishedAt": "2026-12-08T14:27:38+00:00",
+    "fetchedAt": "2026-12-08T18:50:51.517653+00:00",
+    "summary": "در این مقاله، روش‌های مختلف حذف ادمین از پیج اینستاگرام، لغو دسترسی از طریق Meta Business Suite، مدیریت دستگاه‌های متصل به حساب و اقدامات امنیتی ضروری پس از…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "652b89a14622f6",
+    "title": "نشست نو اندیشی دینی، روا داری و نهاد سازی برگزار می شود",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559154/%D9%86%D8%B4%D8%B3%D8%AA-%D9%86%D9%88-%D8%A7%D9%86%D8%AF%DB%8C%D8%B4%DB%8C-%D8%AF%DB%8C%D9%86%DB%8C-%D8%B1%D9%88%D8%A7-%D8%AF%D8%A7%D8%B1%DB%8C-%D9%88-%D9%86%D9%87%D8%A7%D8%AF-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+    "publishedAt": "2026-12-08T12:06:20+00:00",
+    "fetchedAt": "2026-12-08T18:50:51.517653+00:00",
+    "summary": "نخستین نشست از این سلسله نشست ها همزمان با دهمین سالگرد رحلت آیت الله موسوی اردبیلی(ره) با موضوع «نو اندیشی دینی، روا داری و نهاد سازی» برگزار می…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "3acfce43ecfcd2",
+    "title": "تولد ۹۹ سالگی استاد فتح‌الله مجتبایی",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559153/%D8%AA%D9%88%D9%84%D8%AF-%DB%B9%DB%B9-%D8%B3%D8%A7%D9%84%DA%AF%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF-%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D9%84%D9%87-%D9%85%D8%AC%D8%AA%D8%A8%D8%A7%DB%8C%DB%8C",
+    "publishedAt": "2026-12-08T11:50:25+00:00",
+    "fetchedAt": "2026-12-08T18:50:51.517653+00:00",
+    "summary": "امروز استاد فتح‌الله مجتبایی ادیب، پژوهشگر، نویسنده و مترجم به مناسبت زادروزش، در مراسمی که در فرهنگستان زبان و ادب فارسی برگزار شده بود شمع ۹۹ سالگی‌اش را…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
     "id": "2f72ea97772528",
     "title": "اختتامیه نخستین رویداد بین‌المللی کتاب سال اکو",
     "sourceId": "ibna",
@@ -502,7 +582,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/cyrus-the-great-day/",
     "publishedAt": "2026-12-04T14:01:29+00:00",
-    "fetchedAt": "2026-12-08T02:21:15.597371+00:00",
+    "fetchedAt": "2026-12-08T18:50:51.517653+00:00",
     "summary": "he end of October marks a turning point in Iranian history, as we commemorate the day when Kourosh II (559-530 BC) entered and captured Babylon. Dubbed “Cyrus the…",
     "language": "en",
     "topicIds": [
@@ -662,7 +742,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/golabgiri/",
     "publishedAt": "2026-12-03T12:27:45+00:00",
-    "fetchedAt": "2026-12-08T02:21:15.597371+00:00",
+    "fetchedAt": "2026-12-08T18:50:51.517653+00:00",
     "summary": "Golabgiri, meaning “making rosewater”, is a 1,000-year-old festival held annually from mid-May to mid-June in Kashan which honours Iran’s national flower: the Damask Rose – known locally as…",
     "language": "en",
     "topicIds": [
@@ -678,7 +758,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/who-is-zaal/",
     "publishedAt": "2026-12-03T11:20:43+00:00",
-    "fetchedAt": "2026-12-08T02:21:15.597371+00:00",
+    "fetchedAt": "2026-12-08T18:50:51.517653+00:00",
     "summary": "Zaal is a legendary Iranian king and one of the greatest warriors in Ferdowsi’s epic poem, the ‘Shahnameh’ (c. 977–1010 AD). Born with a “face like paradise,” yet…",
     "language": "en",
     "topicIds": [
@@ -1192,86 +1272,6 @@
     "publishedAt": "2026-11-28T17:20:33+00:00",
     "fetchedAt": "2026-11-28T20:21:55.083020+00:00",
     "summary": "وزیر فرهنگ و ارشاد اسلامی همراه جمعی از مدیران این وزارتخانه در آیین یادبود، رضا امیرخانی، نویسنده فقید ایرانی حاضر شد.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "faab10e387c6f0",
-    "title": "زامیاتین از دوگانگی درونی انسان می‌نویسد",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558715/%D8%B2%D8%A7%D9%85%DB%8C%D8%A7%D8%AA%DB%8C%D9%86-%D8%A7%D8%B2-%D8%AF%D9%88%DA%AF%D8%A7%D9%86%DA%AF%DB%8C-%D8%AF%D8%B1%D9%88%D9%86%DB%8C-%D8%A7%D9%86%D8%B3%D8%A7%D9%86-%D9%85%DB%8C-%D9%86%D9%88%DB%8C%D8%B3%D8%AF",
-    "publishedAt": "2026-11-28T14:15:51+00:00",
-    "fetchedAt": "2026-11-28T20:21:55.083020+00:00",
-    "summary": "مراسم رونمایی از کتاب «سیل» نوشته یوگنی زامیاتین، نویسنده برجسته روس، با ترجمه آبتین گلکار و انتشار کتابسرای نیک، روز چهارشنبه با حضور جمعی از علاقه‌مندان به ادبیات…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "438cc07f988621",
-    "title": "تدوین دانشنامه رابعه بلخی با همکاری پژوهشگران ایرانی و تاجیک",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558695/%D8%AA%D8%AF%D9%88%DB%8C%D9%86-%D8%AF%D8%A7%D9%86%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%B1%D8%A7%D8%A8%D8%B9%D9%87-%D8%A8%D9%84%D8%AE%DB%8C-%D8%A8%D8%A7-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D9%BE%DA%98%D9%88%D9%87%D8%B4%DA%AF%D8%B1%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D9%88-%D8%AA%D8%A7%D8%AC%DB%8C%DA%A9",
-    "publishedAt": "2026-11-28T12:35:01+00:00",
-    "fetchedAt": "2026-11-28T20:21:55.083020+00:00",
-    "summary": "محمود شالویی، رئیس انجمن آثار و مفاخر فرهنگی و نظام‌الدین زاهدی، سفیر تاجیکستان در ایران، در دیداری بر تهیه و تدوین دانشنامه‌ای درباره رابعه بلخی، شاعر پارسی‌گوی نیمه…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "22653546641673",
-    "title": "رهبر معظم انقلاب درگذشت رضا امیرخانی را تسلیت گفتند",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558710/%D8%B1%D9%87%D8%A8%D8%B1-%D9%85%D8%B9%D8%B8%D9%85-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D8%AF%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA-%D8%B1%D8%B6%D8%A7-%D8%A7%D9%85%DB%8C%D8%B1%D8%AE%D8%A7%D9%86%DB%8C-%D8%B1%D8%A7-%D8%AA%D8%B3%D9%84%DB%8C%D8%AA-%DA%AF%D9%81%D8%AA%D9%86%D8%AF",
-    "publishedAt": "2026-11-28T11:05:10+00:00",
-    "fetchedAt": "2026-11-28T20:21:55.083020+00:00",
-    "summary": "حضرت آیت‌الله سیّدمجتبی حسینی خامنه‌ای، رهبر معظّم انقلاب، با صدور پیام، درگذشت نویسندهٔ متعهّد و خوش‌قریحه آقای «رضا امیرخانی» را تسلیت گفتند.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "df9962d5ad5cac",
-    "title": "نمایشگاه کتاب باید فرهنگ خواندن، پرسیدن و نقد منصفانه را تقویت کند",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558708/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%D8%AE%D9%88%D8%A7%D9%86%D8%AF%D9%86-%D9%BE%D8%B1%D8%B3%DB%8C%D8%AF%D9%86-%D9%88-%D9%86%D9%82%D8%AF-%D9%85%D9%86%D8%B5%D9%81%D8%A7%D9%86%D9%87-%D8%B1%D8%A7-%D8%AA%D9%82%D9%88%DB%8C%D8%AA",
-    "publishedAt": "2026-11-28T10:36:48+00:00",
-    "fetchedAt": "2026-11-28T20:21:55.083020+00:00",
-    "summary": "قم - علیرضا آرام نویسنده و پژوهشگر قمی بیان کرد: پانزدهمین نمایشگاه کتاب قم زمانی می‌تواند تاثیرگذار باشد که علاوه بر عرضه کتاب، فرهنگ خواندن، پرسیدن، شنیدن و…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "8bcd732e9060c8",
-    "title": "بقا یا اخلاق؛ مسئله بنیادین انسان در رمان «جاده»",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558690/%D8%A8%D9%82%D8%A7-%DB%8C%D8%A7-%D8%A7%D8%AE%D9%84%D8%A7%D9%82-%D9%85%D8%B3%D8%A6%D9%84%D9%87-%D8%A8%D9%86%DB%8C%D8%A7%D8%AF%DB%8C%D9%86-%D8%A7%D9%86%D8%B3%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D9%85%D8%A7%D9%86-%D8%AC%D8%A7%D8%AF%D9%87",
-    "publishedAt": "2026-11-28T08:04:07+00:00",
-    "fetchedAt": "2026-11-28T08:07:50.100342+00:00",
-    "summary": "آذربایجان شرقی - یکصد و هفتادمین نشست نقد کتاب مؤسسه مردم‌نهاد وادی حیات به نقد و بررسی رمان «جاده» اثر کورمک مک‌کارتی اختصاص یافت؛ در این نشست، سجاد…",
     "language": "fa",
     "topicIds": [
       "literature",
