@@ -1,5 +1,85 @@
 [
   {
+    "id": "dad40732f1a3d9",
+    "title": "تعطیلات هم مانع ترویج کتاب‌خوانی در روستاهای گلستان نشد",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559179/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%D8%A7%D8%AA-%D9%87%D9%85-%D9%85%D8%A7%D9%86%D8%B9-%D8%AA%D8%B1%D9%88%DB%8C%D8%AC-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%AE%D9%88%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%D9%87%D8%A7%DB%8C-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D9%86%D8%B4%D8%AF",
+    "publishedAt": "2026-12-09T11:31:53+00:00",
+    "fetchedAt": "2026-12-09T11:43:48.990643+00:00",
+    "summary": "گلستان- علی‌اکبر میرزاآقایی، نویسنده، ناشر و مروج کتاب‌خوانی، در ششمین مقصد سفرهای ترویجی خود به استان گلستان رسید. وی با وجود تعطیلی مدارس در پی شیوع آنفلوآنزا، برنامه…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "a9e92230adebdb",
+    "title": "«از سکوی سرخ» مستندی که با زبان ادبیات سخن می گوید",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559176/%D8%A7%D8%B2-%D8%B3%DA%A9%D9%88%DB%8C-%D8%B3%D8%B1%D8%AE-%D9%85%D8%B3%D8%AA%D9%86%D8%AF%DB%8C-%DA%A9%D9%87-%D8%A8%D8%A7-%D8%B2%D8%A8%D8%A7%D9%86-%D8%A7%D8%AF%D8%A8%DB%8C%D8%A7%D8%AA-%D8%B3%D8%AE%D9%86-%D9%85%DB%8C-%DA%AF%D9%88%DB%8C%D8%AF",
+    "publishedAt": "2026-12-09T08:25:00+00:00",
+    "fetchedAt": "2026-12-09T11:43:48.990643+00:00",
+    "summary": "در ادامه برنامه «شب‌های مستند خانه سینما»، مستند «از سکوی سرخ» ساخته پویا پارسامقام، عصر سه‌شنبه ۱۷ آذرماه، به همت کارگروه نمایش انجمن صنفی کارگردانان سینمای مستند و…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "75e50ec6839207",
+    "title": "«جهان فانی» رونمایی می‌شود",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559175/%D8%AC%D9%87%D8%A7%D9%86-%D9%81%D8%A7%D9%86%DB%8C-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+    "publishedAt": "2026-12-09T08:06:14+00:00",
+    "fetchedAt": "2026-12-09T11:43:48.990643+00:00",
+    "summary": "آیین گرامیداشت هفته پژوهش با عنوان «پاسداشت گذشته، آفرینش آینده» و هم‌زمان با نخستین سالروز درگذشت کامران فانی، همراه با رونمایی از کتاب «جهان فانی» برگزار می‌شود.",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "d25c5db7dcb5f9",
+    "title": "حکایت زن اعرابی در مثنوی؛ تقابل میان نیازهای انسان و نگرش معنوی",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559164/%D8%AD%DA%A9%D8%A7%DB%8C%D8%AA-%D8%B2%D9%86-%D8%A7%D8%B9%D8%B1%D8%A7%D8%A8%DB%8C-%D8%AF%D8%B1-%D9%85%D8%AB%D9%86%D9%88%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D9%85%DB%8C%D8%A7%D9%86-%D9%86%DB%8C%D8%A7%D8%B2%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%D8%B3%D8%A7%D9%86-%D9%88-%D9%86%DA%AF%D8%B1%D8%B4-%D9%85%D8%B9%D9%86%D9%88%DB%8C",
+    "publishedAt": "2026-12-09T08:05:52+00:00",
+    "fetchedAt": "2026-12-09T11:43:48.990643+00:00",
+    "summary": "مرکزی- نشست تخصصی و درس‌گفتار شرح و تفسیر میان رشته‌ای مثنوی معنوی، با حضور استاد زبان و ادبیات فارسی و گروهی از علاقه‌مندان به ادبیات، عرفان و اندیشه…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "b2a27cfc745208",
+    "title": "۶۵ شرکت داخلی و خارجی به نهمین نمایشگاه کاغذ و مقوا می‌آیند",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559083/%DB%B6%DB%B5-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C-%D9%88-%D8%AE%D8%A7%D8%B1%D8%AC%DB%8C-%D8%A8%D9%87-%D9%86%D9%87%D9%85%DB%8C%D9%86-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%DA%A9%D8%A7%D8%BA%D8%B0-%D9%88-%D9%85%D9%82%D9%88%D8%A7-%D9%85%DB%8C-%D8%A2%DB%8C%D9%86%D8%AF",
+    "publishedAt": "2026-12-09T07:56:06+00:00",
+    "fetchedAt": "2026-12-09T11:43:48.990643+00:00",
+    "summary": "رئیس نهمین نمایشگاه بین‌المللی کاغذ، مقوا، کارتن، فرآورده‌های سلولزی و ماشین‌آلات مربوطه، از برگزاری این رویداد با حضور ۶۵ شرکت داخلی و خارجی خبر داد.",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
     "id": "62058829820127",
     "title": "در ستایش صلح",
     "sourceId": "ibna",
@@ -582,7 +662,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/cyrus-the-great-day/",
     "publishedAt": "2026-12-04T14:01:29+00:00",
-    "fetchedAt": "2026-12-08T18:50:51.517653+00:00",
+    "fetchedAt": "2026-12-09T11:43:48.990643+00:00",
     "summary": "he end of October marks a turning point in Iranian history, as we commemorate the day when Kourosh II (559-530 BC) entered and captured Babylon. Dubbed “Cyrus the…",
     "language": "en",
     "topicIds": [
@@ -742,7 +822,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/golabgiri/",
     "publishedAt": "2026-12-03T12:27:45+00:00",
-    "fetchedAt": "2026-12-08T18:50:51.517653+00:00",
+    "fetchedAt": "2026-12-09T11:43:48.990643+00:00",
     "summary": "Golabgiri, meaning “making rosewater”, is a 1,000-year-old festival held annually from mid-May to mid-June in Kashan which honours Iran’s national flower: the Damask Rose – known locally as…",
     "language": "en",
     "topicIds": [
@@ -758,7 +838,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/who-is-zaal/",
     "publishedAt": "2026-12-03T11:20:43+00:00",
-    "fetchedAt": "2026-12-08T18:50:51.517653+00:00",
+    "fetchedAt": "2026-12-09T11:43:48.990643+00:00",
     "summary": "Zaal is a legendary Iranian king and one of the greatest warriors in Ferdowsi’s epic poem, the ‘Shahnameh’ (c. 977–1010 AD). Born with a “face like paradise,” yet…",
     "language": "en",
     "topicIds": [
@@ -1192,86 +1272,6 @@
     "publishedAt": "2026-11-29T07:33:41+00:00",
     "fetchedAt": "2026-11-29T07:43:43.522664+00:00",
     "summary": "دبیرکل نهاد کتابخانه‌های عمومی کشور، از اجرای برنامه‌های پژوهشی و ترویجی جدید با هدف شناخت نیازها و علایق نوجوانان، افزایش مشارکت آن‌ها در فعالیت‌های کتابخوانی و تقویت نقش…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "f99e82767e5c42",
-    "title": "«سرزمین من» بخش ویژه جشنواره بین‌المللی شعر فجر شد",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558750/%D8%B3%D8%B1%D8%B2%D9%85%DB%8C%D9%86-%D9%85%D9%86-%D8%A8%D8%AE%D8%B4-%D9%88%DB%8C%DA%98%D9%87-%D8%AC%D8%B4%D9%86%D9%88%D8%A7%D8%B1%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%B4%D8%B9%D8%B1-%D9%81%D8%AC%D8%B1-%D8%B4%D8%AF",
-    "publishedAt": "2026-11-29T07:30:00+00:00",
-    "fetchedAt": "2026-11-29T07:43:43.522664+00:00",
-    "summary": "بخش ویژه «سرزمین من» در بیست‌ویکمین جشنواره بین‌المللی شعر فجر با هدف گسترش ارتباطات ادبی بین‌المللی و معرفی سروده‌هایی با موضوع وطن، جنگ، دفاع، ایثار، ایستادگی و نوع‌دوستی…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "dad367fa92cfa8",
-    "title": "«سیاوش تا آرش»؛ موضوع نشست مهدی افروزمنش در چشمه نزدیک",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558752/%D8%B3%DB%8C%D8%A7%D9%88%D8%B4-%D8%AA%D8%A7-%D8%A2%D8%B1%D8%B4-%D9%85%D9%88%D8%B6%D9%88%D8%B9-%D9%86%D8%B4%D8%B3%D8%AA-%D9%85%D9%87%D8%AF%DB%8C-%D8%A7%D9%81%D8%B1%D9%88%D8%B2%D9%85%D9%86%D8%B4-%D8%AF%D8%B1-%DA%86%D8%B4%D9%85%D9%87-%D9%86%D8%B2%D8%AF%DB%8C%DA%A9",
-    "publishedAt": "2026-11-29T07:24:35+00:00",
-    "fetchedAt": "2026-11-29T07:43:43.522664+00:00",
-    "summary": "مهدی افروزمنش در بیست‌ودومین برنامه‌ی سلسله‌دیدارهای نویسندگان و خوانندگان، با موضوع «سیاست، جنگ و تناقض میهن‌دوستی» و با محوریت کتاب «سیاوش تا آرش» سخنرانی می‌کند.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "cd9d2fcc1fe358",
-    "title": "کارگاه تخصصی «شاهنامه، نمایشنامه و نیاز جهان امروز» در همدان برگزار می‌شود",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558745/%DA%A9%D8%A7%D8%B1%DA%AF%D8%A7%D9%87-%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C-%D8%B4%D8%A7%D9%87%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D9%88-%D9%86%DB%8C%D8%A7%D8%B2-%D8%AC%D9%87%D8%A7%D9%86-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%AF%D8%B1-%D9%87%D9%85%D8%AF%D8%A7%D9%86",
-    "publishedAt": "2026-11-29T07:02:47+00:00",
-    "fetchedAt": "2026-11-29T07:43:43.522664+00:00",
-    "summary": "همدان - در نخستین روز جشنواره تئاتر کودک، کارگاه تخصصی «شاهنامه، نمایشنامه و نیاز جهان امروز» در همدان برگزار می‌شود.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "0a9a1f4fa0b72e",
-    "title": "ماجرایی اثرگذار در تاریخ جنگ سرد",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558747/%D9%85%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%D8%A7%D8%AB%D8%B1%DA%AF%D8%B0%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D8%AC%D9%86%DA%AF-%D8%B3%D8%B1%D8%AF",
-    "publishedAt": "2026-11-29T07:01:15+00:00",
-    "fetchedAt": "2026-11-29T07:43:43.522664+00:00",
-    "summary": "مک‌اینتایر در این کتاب به ماجرای زندگی و اقدامات اولگ گوردیفسکی که از سال ۱۹۷۴ تا ۱۹۸۵ مأموری دوجانبه بود پرداخته است. گوردیفسکی پس از آنکه به علت…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "28d0aacc8c47b5",
-    "title": "حضور وزیر فرهنگ در آیین یادبود رضا امیرخانی",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558718/%D8%AD%D8%B6%D9%88%D8%B1-%D9%88%D8%B2%DB%8C%D8%B1-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%D8%AF%D8%B1-%D8%A2%DB%8C%DB%8C%D9%86-%DB%8C%D8%A7%D8%AF%D8%A8%D9%88%D8%AF-%D8%B1%D8%B6%D8%A7-%D8%A7%D9%85%DB%8C%D8%B1%D8%AE%D8%A7%D9%86%DB%8C",
-    "publishedAt": "2026-11-28T17:20:33+00:00",
-    "fetchedAt": "2026-11-28T20:21:55.083020+00:00",
-    "summary": "وزیر فرهنگ و ارشاد اسلامی همراه جمعی از مدیران این وزارتخانه در آیین یادبود، رضا امیرخانی، نویسنده فقید ایرانی حاضر شد.",
     "language": "fa",
     "topicIds": [
       "literature",
