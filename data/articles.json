@@ -1,5 +1,85 @@
 [
   {
+    "id": "720073f39027ad",
+    "title": "«موزه شبانه واژه‌ها» میزبان آثار ادبی دانشجویان دانشگاه شیراز شد",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559210/%D9%85%D9%88%D8%B2%D9%87-%D8%B4%D8%A8%D8%A7%D9%86%D9%87-%D9%88%D8%A7%DA%98%D9%87-%D9%87%D8%A7-%D9%85%DB%8C%D8%B2%D8%A8%D8%A7%D9%86-%D8%A2%D8%AB%D8%A7%D8%B1-%D8%A7%D8%AF%D8%A8%DB%8C-%D8%AF%D8%A7%D9%86%D8%B4%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2",
+    "publishedAt": "2026-12-11T14:19:08+00:00",
+    "fetchedAt": "2026-12-11T15:26:39.713840+00:00",
+    "summary": "فارس- کانون اندیشه و مطالعات فرهنگی دانشگاه شیراز با همکاری کانون کتاب دانشگاه علوم پزشکی شیراز، نمایشگاه مجازی «موزه شبانه واژه‌ها» را با هدف معرفی و انتشار آثار…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "0ee25ddb448d3b",
+    "title": "گویش همدانی به عنوان اثر ناملموس به ثبت ملی برسد",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559214/%DA%AF%D9%88%DB%8C%D8%B4-%D9%87%D9%85%D8%AF%D8%A7%D9%86%DB%8C-%D8%A8%D9%87-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D8%AB%D8%B1-%D9%86%D8%A7%D9%85%D9%84%D9%85%D9%88%D8%B3-%D8%A8%D9%87-%D8%AB%D8%A8%D8%AA-%D9%85%D9%84%DB%8C-%D8%A8%D8%B1%D8%B3%D8%AF",
+    "publishedAt": "2026-12-11T10:53:56+00:00",
+    "fetchedAt": "2026-12-11T15:26:39.713840+00:00",
+    "summary": "همدان - نماینده همدان و فامنین در مجلس خواستار ثبت ملی گویش اصیل همدانی شد و گفت: انتظار می‌رود گویش همدانی به عنوان یک اثر ناملموس در میراث…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "7f4311b82d7ccf",
+    "title": "وهاب‌زاده و توحیدی میراث‌داران زنده دانش و تجربه باستان‌شناسی ایران",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559213/%D9%88%D9%87%D8%A7%D8%A8-%D8%B2%D8%A7%D8%AF%D9%87-%D9%88-%D8%AA%D9%88%D8%AD%DB%8C%D8%AF%DB%8C-%D9%85%DB%8C%D8%B1%D8%A7%D8%AB-%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B2%D9%86%D8%AF%D9%87-%D8%AF%D8%A7%D9%86%D8%B4-%D9%88-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%A8%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B4%D9%86%D8%A7%D8%B3%DB%8C",
+    "publishedAt": "2026-12-11T08:08:36+00:00",
+    "fetchedAt": "2026-12-11T15:26:39.713840+00:00",
+    "summary": "آذربایجان‌غربی-رئیس کل موزه‌ ملی ایران گفت: استادان وهاب‌زاده و توحیدی، میراث‌داران زنده فرهنگ و دانش کشور هستند، آنها نه تنها صاحب تجربه، بلکه حامل خاطرات و دانش ارزشمند…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "7a3e54081994a8",
+    "title": "مفاخر گیلان همواره منشأ خیر و خدمت هستند",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559204/%D9%85%D9%81%D8%A7%D8%AE%D8%B1-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D9%87%D9%85%D9%88%D8%A7%D8%B1%D9%87-%D9%85%D9%86%D8%B4%D8%A3-%D8%AE%DB%8C%D8%B1-%D9%88-%D8%AE%D8%AF%D9%85%D8%AA-%D9%87%D8%B3%D8%AA%D9%86%D8%AF",
+    "publishedAt": "2026-12-11T08:05:36+00:00",
+    "fetchedAt": "2026-12-11T15:26:39.713840+00:00",
+    "summary": "گیلان - استاندار و رئیس انجمن مفاخر گیلان، مفاخر استان را نامدارانی عنوان کرد که نه فقط در گیلان، بلکه فراتر از مرزهای جغرافیایی استان نیز منشأ اثر…",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
+    "id": "1f1ef70cb34d60",
+    "title": "انتشار کتاب «جنوب از جنوب شرقی»",
+    "sourceId": "ibna",
+    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
+    "sourceUrl": "https://www.ibna.ir/news/559191/%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%DA%A9%D8%AA%D8%A7%D8%A8-%D8%AC%D9%86%D9%88%D8%A8-%D8%A7%D8%B2-%D8%AC%D9%86%D9%88%D8%A8-%D8%B4%D8%B1%D9%82%DB%8C",
+    "publishedAt": "2026-12-11T07:13:25+00:00",
+    "fetchedAt": "2026-12-11T15:26:39.713840+00:00",
+    "summary": "فارس - کتاب مجموعه داستان مینیمال با عنوان «جنوب از جنوب شرقی» از سوی نشر فرنام منتشر شد.",
+    "language": "fa",
+    "topicIds": [
+      "literature",
+      "press"
+    ],
+    "kind": "article"
+  },
+  {
     "id": "adc8aca52d5873",
     "title": "ادبیات مدرن ایران را می‌توان به پیش و پس از رضا امیرخانی تقسیم کرد",
     "sourceId": "ibna",
@@ -822,7 +902,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/cyrus-the-great-day/",
     "publishedAt": "2026-12-04T14:01:29+00:00",
-    "fetchedAt": "2026-12-10T23:11:21.426464+00:00",
+    "fetchedAt": "2026-12-11T15:26:39.713840+00:00",
     "summary": "he end of October marks a turning point in Iranian history, as we commemorate the day when Kourosh II (559-530 BC) entered and captured Babylon. Dubbed “Cyrus the…",
     "language": "en",
     "topicIds": [
@@ -982,7 +1062,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/golabgiri/",
     "publishedAt": "2026-12-03T12:27:45+00:00",
-    "fetchedAt": "2026-12-10T23:11:21.426464+00:00",
+    "fetchedAt": "2026-12-11T15:26:39.713840+00:00",
     "summary": "Golabgiri, meaning “making rosewater”, is a 1,000-year-old festival held annually from mid-May to mid-June in Kashan which honours Iran’s national flower: the Damask Rose – known locally as…",
     "language": "en",
     "topicIds": [
@@ -998,7 +1078,7 @@
     "sourceTitle": "بنیاد میراث ایران",
     "sourceUrl": "https://ihf.org.uk/blog/who-is-zaal/",
     "publishedAt": "2026-12-03T11:20:43+00:00",
-    "fetchedAt": "2026-12-10T23:11:21.426464+00:00",
+    "fetchedAt": "2026-12-11T15:26:39.713840+00:00",
     "summary": "Zaal is a legendary Iranian king and one of the greatest warriors in Ferdowsi’s epic poem, the ‘Shahnameh’ (c. 977–1010 AD). Born with a “face like paradise,” yet…",
     "language": "en",
     "topicIds": [
@@ -1192,86 +1272,6 @@
     "publishedAt": "2026-11-30T13:15:55+00:00",
     "fetchedAt": "2026-12-01T02:43:38.683187+00:00",
     "summary": "همزمان با روز مادر از بانوی شاهنامه‌خوان رادیو تجلیل شد.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "720501daa668ce",
-    "title": "رونمایی از نسخه‌ ترمیم‌شده‌ فیلم «لبئوس به‌ نام تادئوس» اُوانسیان",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558831/%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%D9%86%D8%B3%D8%AE%D9%87-%D8%AA%D8%B1%D9%85%DB%8C%D9%85-%D8%B4%D8%AF%D9%87-%D9%81%DB%8C%D9%84%D9%85-%D9%84%D8%A8%D8%A6%D9%88%D8%B3-%D8%A8%D9%87-%D9%86%D8%A7%D9%85-%D8%AA%D8%A7%D8%AF%D8%A6%D9%88%D8%B3-%D8%A7%D9%88%D8%A7%D9%86%D8%B3%DB%8C%D8%A7%D9%86",
-    "publishedAt": "2026-11-30T13:12:43+00:00",
-    "fetchedAt": "2026-12-01T02:43:38.683187+00:00",
-    "summary": "فیلم «لبئوس به‌نام تادئوس» (قره کلیسا) ساخته آربی اُوانسیان پنجشنبه ۱۲ آذرماه در خانه هنرمندان روی پرده می‌رود.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "0dc2eef848a4f7",
-    "title": "سیر مطالعاتی آشنایی با آثار رضا امیرخانی منتشر شد",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558817/%D8%B3%DB%8C%D8%B1-%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D8%A7%D8%AA%DB%8C-%D8%A2%D8%B4%D9%86%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7-%D8%A2%D8%AB%D8%A7%D8%B1-%D8%B1%D8%B6%D8%A7-%D8%A7%D9%85%DB%8C%D8%B1%D8%AE%D8%A7%D9%86%DB%8C-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%D8%B4%D8%AF",
-    "publishedAt": "2026-11-30T12:28:41+00:00",
-    "fetchedAt": "2026-12-01T02:43:38.683187+00:00",
-    "summary": "نهاد کتابخانه‌های عمومی کشور، سیر مطالعاتی «آشنایی با آثار رضا امیرخانی» با هدف آشنایی بیشتر مخاطبان با آثار امیرخانی و دغدغه‌هایی که در نوشته‌هایش دنبال می‌کرد را منتشر…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "66a83bc23b804b",
-    "title": "ترجمه و انتشار دو نمایشنامه بریتانیایی از نیک پین و نینا رین",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558823/%D8%AA%D8%B1%D8%AC%D9%85%D9%87-%D9%88-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%AF%D9%88-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%D9%86%D8%A7%D9%85%D9%87-%D8%A8%D8%B1%DB%8C%D8%AA%D8%A7%D9%86%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%D9%86%DB%8C%DA%A9-%D9%BE%DB%8C%D9%86-%D9%88-%D9%86%DB%8C%D9%86%D8%A7-%D8%B1%DB%8C%D9%86",
-    "publishedAt": "2026-11-30T12:11:52+00:00",
-    "fetchedAt": "2026-12-01T02:43:38.683187+00:00",
-    "summary": "دو نمایشنامه «آسمان‌های موازی» نوشته نیک پین و «قبیله‌ها» نوشته نینا رین، از سوی نشر عنوان در دسترس علاقه‌مندان قرار گرفته است.",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "206cf2fd47cf7f",
-    "title": "نسخه خطی «جلاءالعیون»، روایت زندگی حضرت فاطمه زهرا (س)",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558826/%D9%86%D8%B3%D8%AE%D9%87-%D8%AE%D8%B7%DB%8C-%D8%AC%D9%84%D8%A7%D8%A1%D8%A7%D9%84%D8%B9%DB%8C%D9%88%D9%86-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%D8%AD%D8%B6%D8%B1%D8%AA-%D9%81%D8%A7%D8%B7%D9%85%D9%87-%D8%B2%D9%87%D8%B1%D8%A7-%D8%B3",
-    "publishedAt": "2026-11-30T11:29:03+00:00",
-    "fetchedAt": "2026-12-01T02:43:38.683187+00:00",
-    "summary": "به‌مناسبت سالروز ولادت حضرت فاطمه زهرا (س)، نسخه‌ای خطی «جلاءالعیون» معرفی می‌شود. این اثر فارسی علامه محمدباقر مجلسی، بابی مستقل در هشت فصل درباره زندگی و فضائل آن…",
-    "language": "fa",
-    "topicIds": [
-      "literature",
-      "press"
-    ],
-    "kind": "article"
-  },
-  {
-    "id": "da14c10f4d5a90",
-    "title": "پنج نویسنده مشهور جهان که پزشک بودند",
-    "sourceId": "ibna",
-    "sourceTitle": "خبرگزاری کتاب ایران (ایبنا)",
-    "sourceUrl": "https://www.ibna.ir/news/558616/%D9%BE%D9%86%D8%AC-%D9%86%D9%88%DB%8C%D8%B3%D9%86%D8%AF%D9%87-%D9%85%D8%B4%D9%87%D9%88%D8%B1-%D8%AC%D9%87%D8%A7%D9%86-%DA%A9%D9%87-%D9%BE%D8%B2%D8%B4%DA%A9-%D8%A8%D9%88%D8%AF%D9%86%D8%AF",
-    "publishedAt": "2026-11-30T08:29:00+00:00",
-    "fetchedAt": "2026-11-30T08:45:16.083466+00:00",
-    "summary": "برخی از برجسته‌ترین نویسندگان جهان پیش از آنکه با آثار ادبی خود به شهرت برسند، در حرفه پزشکی فعالیت می‌کردند. تجربه مواجهه با بیماران، مشاهده رنج‌های انسانی و…",
     "language": "fa",
     "topicIds": [
       "literature",
