@@ -1,6 +1,6 @@
 {
-  "lastAttemptAt": "2026-12-18T05:39:37.482939+00:00",
-  "lastSuccessAt": "2026-12-18T05:39:37.482939+00:00",
+  "lastAttemptAt": "2026-12-18T13:04:13.920486+00:00",
+  "lastSuccessAt": "2026-12-18T13:04:13.920486+00:00",
   "successfulSources": 3,
   "sourceCount": 3,
   "sources": [
@@ -9,7 +9,7 @@
       "title": "بخارا",
       "ok": true,
       "itemCount": 5,
-      "latestPublishedAt": "2026-11-09T19:38:03+00:00"
+      "latestPublishedAt": "2026-12-18T08:41:39+00:00"
     },
     {
       "sourceId": "ihf",
@@ -23,7 +23,7 @@
       "title": "خبرگزاری کتاب ایران (ایبنا)",
       "ok": true,
       "itemCount": 5,
-      "latestPublishedAt": "2026-12-18T05:30:00+00:00"
+      "latestPublishedAt": "2026-12-18T09:29:51+00:00"
     }
   ],
   "itemCount": 80,
