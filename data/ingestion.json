@@ -1,7 +1,7 @@
 {
-  "lastAttemptAt": "2026-12-24T18:59:30.341319+00:00",
-  "lastSuccessAt": "2026-12-24T18:59:30.341319+00:00",
-  "successfulSources": 3,
+  "lastAttemptAt": "2026-12-25T06:33:35.285998+00:00",
+  "lastSuccessAt": "2026-12-25T06:33:35.285998+00:00",
+  "successfulSources": 2,
   "sourceCount": 3,
   "sources": [
     {
@@ -14,16 +14,15 @@
     {
       "sourceId": "ihf",
       "title": "بنیاد میراث ایران",
-      "ok": true,
-      "itemCount": 3,
-      "latestPublishedAt": "2026-12-04T14:01:29+00:00"
+      "ok": false,
+      "error": "ParseError"
     },
     {
       "sourceId": "ibna",
       "title": "خبرگزاری کتاب ایران (ایبنا)",
       "ok": true,
       "itemCount": 5,
-      "latestPublishedAt": "2026-12-24T15:59:48+00:00"
+      "latestPublishedAt": "2026-12-25T05:34:00+00:00"
     }
   ],
   "itemCount": 80,
