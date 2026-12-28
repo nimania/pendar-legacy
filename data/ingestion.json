@@ -1,15 +1,14 @@
 {
-  "lastAttemptAt": "2026-12-28T07:01:55.720755+00:00",
-  "lastSuccessAt": "2026-12-28T07:01:55.720755+00:00",
-  "successfulSources": 3,
+  "lastAttemptAt": "2026-12-28T22:46:32.113390+00:00",
+  "lastSuccessAt": "2026-12-28T22:46:32.113390+00:00",
+  "successfulSources": 2,
   "sourceCount": 3,
   "sources": [
     {
       "sourceId": "bukhara",
       "title": "بخارا",
-      "ok": true,
-      "itemCount": 5,
-      "latestPublishedAt": "2026-12-18T08:41:39+00:00"
+      "ok": false,
+      "error": "ParseError"
     },
     {
       "sourceId": "ihf",
@@ -23,7 +22,7 @@
       "title": "خبرگزاری کتاب ایران (ایبنا)",
       "ok": true,
       "itemCount": 5,
-      "latestPublishedAt": "2026-12-28T05:35:42+00:00"
+      "latestPublishedAt": "2026-12-28T19:59:08+00:00"
     }
   ],
   "itemCount": 80,
