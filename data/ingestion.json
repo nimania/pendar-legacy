@@ -1,6 +1,6 @@
 {
-  "lastAttemptAt": "2026-12-31T20:00:09.930741+00:00",
-  "lastSuccessAt": "2026-12-31T20:00:09.930741+00:00",
+  "lastAttemptAt": "2027-01-01T07:19:06.784386+00:00",
+  "lastSuccessAt": "2027-01-01T07:19:06.784386+00:00",
   "successfulSources": 3,
   "sourceCount": 3,
   "sources": [
@@ -23,7 +23,7 @@
       "title": "خبرگزاری کتاب ایران (ایبنا)",
       "ok": true,
       "itemCount": 5,
-      "latestPublishedAt": "2026-12-31T11:21:15+00:00"
+      "latestPublishedAt": "2027-01-01T06:49:27+00:00"
     }
   ],
   "itemCount": 80,
